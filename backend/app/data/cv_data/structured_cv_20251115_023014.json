@@ -1,0 +1,160 @@
+{
+  "timestamp": "2025-11-15T02:30:14.289423",
+  "structured_cv": {
+    "summary": "Freshman ICT engineering student at the Higher School Of Communication Of Tunis with a deep interest in Artificial Intelligence and Machine Learning. Driven by curiosity and innovation, I'm actively delving into emerging AI technologies and modern machine learning methodologies.",
+    "contact": {
+      "name": "MOHAMED AMINE MSADDAK",
+      "email": "mohamedamine.msaddak@supcom.tn",
+      "phone": "+216 50 767 482",
+      "location": "Tunisia",
+      "linkedin": "https://www.linkedin.com/in/mohamed-amine-msaddak",
+      "github": "Not provided",
+      "portfolio": "Not provided"
+    },
+    "experience": [],
+    "education": [
+      {
+        "id": "edu_1",
+        "degree": "ICT Engineering Degree",
+        "institution": "Higher School Of Communication Of Tunis",
+        "location": "Ariana, Tunisia",
+        "startDate": "Sep 2024",
+        "endDate": "Present",
+        "gpa": "Not provided",
+        "description": "Relevant Coursework: Telecommunication Networks, Artificial Intelligence and Big Data.",
+        "achievements": []
+      },
+      {
+        "id": "edu_2",
+        "degree": "Pre-Engineering Studies",
+        "institution": "Preparatory Institute for Engineering Studies of Monastir",
+        "location": "Monastir, Tunisia",
+        "startDate": "Sep 2022",
+        "endDate": "Jun 2024",
+        "gpa": "Not provided",
+        "description": "",
+        "achievements": [
+          "Ranked: 24/787"
+        ]
+      },
+      {
+        "id": "edu_3",
+        "degree": "Secondary Education",
+        "institution": "Ibn Sina High School",
+        "location": "Mahdia, Tunisia",
+        "startDate": "Sep 2018",
+        "endDate": "Jun 2022",
+        "gpa": "Not provided",
+        "description": "",
+        "achievements": [
+          "Technical Sciences Baccalaureate: Score: 16.92/20"
+        ]
+      }
+    ],
+    "skills": {
+      "technical": [
+        "Python",
+        "C",
+        "C++",
+        "MATLAB",
+        "Linear Algebra",
+        "Advanced calculus",
+        "Probability & Probability Distributions",
+        "Optimization Techniques",
+        "Descriptive Statistics",
+        "Data Visualization",
+        "Machine Learning",
+        "Deep Learning",
+        "NLP",
+        "LLMs",
+        "SQL",
+        "Network Telecommunications",
+        "ML",
+        "DL",
+        "Database Systems",
+        "Development Tools",
+        "Frameworks",
+        "AI Frameworks",
+        "Machine Learning Frameworks",
+        "Database Management",
+        "Data Warehousing",
+        "UML"
+      ],
+      "languages": [
+        "English (upper intermediate)",
+        "French (intermediate)",
+        "Arabic (Native Language)",
+        "Romanian (beginner)"
+      ],
+      "tools": [],
+      "soft_skills": [],
+      "other": [
+        "Sports",
+        "Gaming",
+        "Photography"
+      ]
+    },
+    "projects": [],
+    "certifications": [
+      {
+        "id": "cert_1",
+        "name": "NVIDIA Deep Learning Fundamentals",
+        "issuer": "NVIDIA",
+        "date": "Not provided",
+        "credential": "Not provided"
+      },
+      {
+        "id": "cert_2",
+        "name": "Cisco CCNA1",
+        "issuer": "Cisco",
+        "date": "Not provided",
+        "credential": "Not provided"
+      },
+      {
+        "id": "cert_3",
+        "name": "MATLAB Fundamentals",
+        "issuer": "Not provided",
+        "date": "Not provided",
+        "credential": "Not provided"
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [
+      {
+        "id": "act_1",
+        "organization": "IEEE Sup'Com",
+        "title": "Member",
+        "startDate": "Sep 2024",
+        "endDate": "Present",
+        "description": ""
+      },
+      {
+        "id": "act_2",
+        "organization": "Google DSC Sup'Com",
+        "title": "Member",
+        "startDate": "Sep 2024",
+        "endDate": "Present",
+        "description": ""
+      },
+      {
+        "id": "act_3",
+        "organization": "Team Sup'Com",
+        "title": "Member",
+        "startDate": "Sep 2024",
+        "endDate": "Present",
+        "description": ""
+      }
+    ],
+    "volunteer": [],
+    "other_sections": {}
+  },
+  "original_text": "Processed from file",
+  "job_description": "",
+  "file_info": {
+    "filename": "Amine-CV.pdf",
+    "file_size_bytes": 272154,
+    "links_found": 3,
+    "processing_method": "PDF visual analysis + extracted links"
+  }
+}

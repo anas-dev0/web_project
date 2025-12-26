@@ -1,0 +1,109 @@
+{
+  "timestamp": "2025-11-16T20:14:22.153807",
+  "structured_cv": {
+    "summary": "Ambitious First-year ICT Engineering student at Sup'Com, passionate about machine learning, natural language processing, and impactful web development. Demonstrated leadership as Technical Manager for the IndabaX Tunisia 2025 website and achieved 7th place in an NLP-focused AI Anomaly Hackathon. Eager to leverage strong foundational skills in C++, SQL, and Python in a challenging summer internship.",
+    "contact": {
+      "name": "Anas Aouini",
+      "email": "anas.aouini@supcom.tn",
+      "phone": "+21658934007",
+      "location": "Tunis, Tunisia",
+      "linkedin": "https://www.linkedin.com/in/anas.aouini",
+      "github": "Not provided",
+      "portfolio": "Not provided"
+    },
+    "experience": [
+      {
+        "id": "exp_1",
+        "title": "Technical Manager",
+        "company": "IndabaX Tunisia",
+        "location": "Not provided",
+        "startDate": "2024",
+        "endDate": "2025",
+        "description": "Served as technical manager, single-handedly developing a responsive website (indabaxtunisia.com/2025) using HTML, CSS, and JavaScript. Implemented SEO best practices to enhance visibility and ensured cross-device compatibility.",
+        "bullets": []
+      }
+    ],
+    "education": [
+      {
+        "id": "edu_1",
+        "degree": "Engineering Cycle in Information and Communication Technologies",
+        "institution": "Sup'Com",
+        "location": "Tunis, Tunisia",
+        "startDate": "09/2024",
+        "endDate": "Present",
+        "gpa": "Not provided",
+        "description": "Not provided",
+        "achievements": []
+      },
+      {
+        "id": "edu_2",
+        "degree": "Preparatory Cycle for Engineering Studies, Focused on mathematics, physics, and foundational engineering principles",
+        "institution": "IPEIN - Institut Préparatoire aux Études d'Ingénieur de Nabeul",
+        "location": "Nabeul, Tunisia",
+        "startDate": "09/2022",
+        "endDate": "06/2024",
+        "gpa": "Not provided",
+        "description": "Not provided",
+        "achievements": []
+      }
+    ],
+    "skills": {
+      "technical": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Flask",
+        "Python",
+        "C++",
+        "SQL Databases",
+        "Machine Learning (Beginner)",
+        "Deep Learning (Beginner)"
+      ],
+      "languages": [
+        "Arabic (Native)",
+        "English (Fluent)",
+        "French (Fluent)",
+        "German (Beginner)"
+      ],
+      "tools": [],
+      "soft_skills": [
+        "Problem-Solving",
+        "Adaptability",
+        "Team Collaboration"
+      ],
+      "other": []
+    },
+    "projects": [],
+    "certifications": [],
+    "awards": [],
+    "publications": [],
+    "activities": [
+      {
+        "id": "act_1",
+        "organization": "GDG Sup'Com",
+        "title": "Participant (AI Anomaly Hackathon)",
+        "startDate": "2024",
+        "endDate": "2024",
+        "description": "Participated in first-ever NLP-focused hackathon, collaborating on a natural language processing project using Python, with team placing 7th out of 18 teams. Demonstrated teamwork and foundational NLP skills in a competitive setting."
+      },
+      {
+        "id": "act_2",
+        "organization": "ENIT",
+        "title": "Competitor (League of Coders)",
+        "startDate": "2024",
+        "endDate": "2024",
+        "description": "Competed in a competitive programming contest, solving algorithmic challenges using C++ and Python. Enhanced problem-solving and coding efficiency under time constraints."
+      }
+    ],
+    "volunteer": [],
+    "other_sections": {}
+  },
+  "original_text": "Processed from file",
+  "job_description": "Clinero befreit Zahnarztpraxen von der Verwaltung. Der größte Schmerzpunkt heute: die Abrechnung. Unser agentisches OS automatisiert Dokumentation, Prüfung und Abrechnung zu 90% im Backend – ohne Systemwechsel in der Praxis.Mit produktiver Technologie, zahlender Kundenbasis und Profitabilität verfügen wir über ein belastbares Fundament, das wir jetzt gezielt skalieren. AlsAI Founding Engineerentwickelt du unseren Application-Layer weiter und bringst LLM-gestützte Automatisierung zuverlässig in den Praxisalltag.Unser Angebot: bis zu100k Fixgehalt + echtes EquityAufgabenDein Impact & Ownership ab Tag 1Applikation-Layer weiterentwickeln:Du entwickelst die Arbeitsumgebung für unsere Coding-Experts und realisierst spezialisierte Agenten für Abrechnungsfälle mit dem Ziel, 90% Automatisierung stabil im Betrieb zu erreichenPraxissysteme nahtlos anbinden:APIs, UI-Automation/ RPA, lokale Agenten – du sorgst für sichere und robuste Datenflüsse in die Praxis. Ohne Systemwechsel und sauberes Monitoring & AlertingSkalierbare Codebase & Rollouts:Du treibst Architektur, Multi-Tenant-Fähigkeit, Konfiguration und Zero-Downtime-Deployments voran. Schnelles Shippen ohne Qualität zu verlierenBuild mit echten Nutzer:innen:Du arbeitest im Live-Betrieb eng mit Medical-Coding-Experts und Praxen, holst direktes Feedback und erhöhst messbar Automatisierungsgrad, Durchlaufgeschwindigkeit und GenauigkeitQualifikationDein Profil4–6 Jahre Softwareentwicklung(Python, TypeScript, React/Next.js, SQL) mit soliden Patterns, Tests, CI/CD und Cloud-Erfahrung (AWS/Azure)AI-/Automationspraxis:erste Erfahrung mit LLMs/Agenten/RAG – oder nachweisbar schnelle Einarbeitung; Fokus aufProduktiv-Einsatz, nicht nur Notebook-DemosIntegrations- & Reliability-Mindset:APIs, UI-Automation/RPA; Observability (Monitoring/Alerting, SLIs/SLOs), Queues/Retries/IdempotenzArbeitsweise & Sprache:schnell bauen, lernen, liefern; Ownership & Produktdenken; Deutsch C1BenefitsUnser AngebotVergütung:Bis zu 100k FixgehaltBeteiligung:Echtes Equity (Vesting 4/1) – mit signifikantem Upside bei starker Performance & wachsender VerantwortungSetup: Remote/ Home Office möglich, flexible Zeiten, Office in München;MacBookund alle Tools, die du brauchstImpact & Entwicklung: Ownership ab Tag 1, direkter Zugang zum Gründerteam, klarer Wachstumspfad (Lead/ CTO-Track),etabliertes Geschäftsmodell & Marktzugang. Du steigst direkt in dieSkalierungein",
+  "file_info": {
+    "filename": "Anas_Aouini_CV (14).pdf",
+    "file_size_bytes": 49795,
+    "links_found": 3,
+    "processing_method": "PDF visual analysis + extracted links"
+  }
+}

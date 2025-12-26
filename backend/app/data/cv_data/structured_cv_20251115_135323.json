@@ -1,0 +1,112 @@
+{
+  "timestamp": "2025-11-15T13:53:23.292845",
+  "structured_cv": {
+    "summary": "First-year ICT Engineering student at Sup'Com with a passion for machine learning, natural language processing, and web development. Led the development of the IndabaX Tunisia 2025 website as technical manager and placed 7th in an NLP-focused AI Anomaly Hackathon. Seeking a summer internship to apply expertise in C++, SQL, and Python to innovative projects.",
+    "contact": {
+      "name": "Anas Aouini",
+      "email": "anas.aouini@supcom.tn",
+      "phone": "+216 58934007",
+      "location": "Tunis, Tunisia",
+      "linkedin": "https://www.linkedin.com/in/anas.aouini",
+      "github": "Not provided",
+      "portfolio": "Not provided"
+    },
+    "experience": [
+      {
+        "id": "exp_1",
+        "title": "Technical Manager",
+        "company": "IndabaX Tunisia",
+        "location": "Not provided",
+        "startDate": "2024",
+        "endDate": "2025",
+        "description": "Served as technical manager, single-handedly developing a responsive website (indabaxtunisia.com/2025) using HTML, CSS, and JavaScript. Implemented SEO best practices to enhance visibility and ensured cross-device compatibility.",
+        "bullets": [
+          "Served as technical manager, single-handedly developing a responsive website (indabaxtunisia.com/2025) using HTML, CSS, and JavaScript.",
+          "Implemented SEO best practices to enhance visibility and ensured cross-device compatibility."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "id": "edu_1",
+        "degree": "Engineering Cycle in Information and Communication Technologies",
+        "institution": "Sup'Com",
+        "location": "Tunis, Tunisia",
+        "startDate": "09/2024",
+        "endDate": "Present",
+        "gpa": "Not provided",
+        "description": "Not provided",
+        "achievements": []
+      },
+      {
+        "id": "edu_2",
+        "degree": "Preparatory Cycle for Engineering Studies, Focused on mathematics, physics, and foundational engineering principles",
+        "institution": "IPEIN - Institut Préparatoire aux Études d'Ingénieur de Nabeul",
+        "location": "Nabeul, Tunisia",
+        "startDate": "09/2022",
+        "endDate": "06/2024",
+        "gpa": "Not provided",
+        "description": "Not provided",
+        "achievements": []
+      }
+    ],
+    "skills": {
+      "technical": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Flask",
+        "Python",
+        "C++",
+        "SQL Databases",
+        "Machine Learning (Beginner)",
+        "Deep Learning (Beginner)"
+      ],
+      "languages": [
+        "Arabic (Native)",
+        "English (Fluent)",
+        "French (Fluent)",
+        "German (Beginner)"
+      ],
+      "tools": [],
+      "soft_skills": [
+        "Problem-Solving",
+        "Adaptability",
+        "Team Collaboration"
+      ],
+      "other": []
+    },
+    "projects": [],
+    "certifications": [],
+    "awards": [],
+    "publications": [],
+    "activities": [
+      {
+        "id": "act_1",
+        "organization": "GDG Sup'Com",
+        "title": "Participant (AI Anomaly Hackathon)",
+        "startDate": "2024",
+        "endDate": "2024",
+        "description": "Participated in first-ever NLP-focused hackathon, collaborating on a natural language processing project using Python, with team placing 7th out of 18 teams. Demonstrated teamwork and foundational NLP skills in a competitive setting."
+      },
+      {
+        "id": "act_2",
+        "organization": "ENIT",
+        "title": "Competitor (League of Coders)",
+        "startDate": "2024",
+        "endDate": "2024",
+        "description": "Competed in a competitive programming contest, solving algorithmic challenges using C++ and Python. Enhanced problem-solving and coding efficiency under time constraints."
+      }
+    ],
+    "volunteer": [],
+    "other_sections": {}
+  },
+  "original_text": "Processed from file",
+  "job_description": "Are you passionate about web design and eager to turn ideas into clean, functional user interfaces? We’re looking for a Frontend Development Intern to support our digital projects by helping build responsive, intuitive, and visually engaging web experiences. This remote internship is ideal for students or recent graduates who want to strengthen their technical skills in a real professional environment.\r\n\r\nWhat You’ll Do \r\n\r\n\r\nAssist in developing and maintaining responsive web pages and user interfaces\r\n\r\n \r\nCollaborate with designers and backend developers to implement new features\r\n\r\n \r\nOptimize websites for performance and accessibility\r\n\r\n \r\nTest and debug applications to ensure smooth functionality\r\n\r\n \r\nContribute creative ideas to improve design and user experience\r\n\r\n \r\n\r\nRequirements\r\n\r\nWhat We’re Looking For \r\n\r\nBasic knowledge of HTML, CSS, and JavaScript (React or Vue.js is a plus)\r\n\r\n \r\nUnderstanding of responsive design and browser compatibility\r\n\r\n \r\nCuriosity about UI/UX principles\r\n\r\n \r\nStrong attention to detail and willingness to learn\r\n\r\n \r\nAbility to work independently and communicate clearly in a remote setting\r\n\r\n \r\n\r\n\r\nBenefits\r\n\r\nWhat You’ll Gain \r\n\r\nFlexible remote work experience\r\n\r\n \r\nMentorship from experienced developers\r\n\r\n \r\nReal-world exposure to agile project workflows\r\n\r\n \r\nA completion certificate and reference letter based on performance\r\n\r\n \r\nA supportive environment that values growth, curiosity, and initiative\r\n\r\n\r\n\r\nDesired Skills and Experience\r\nWhat we're looking for: Bachelor's degree in Computer Science, Software Engineering, or a related field. 1-2 years of experience in software development, including internships or personal projects. Proficiency in at least one programming language (e.g., Python, JavaScript, Java). Understanding of software development methodologies like Agile or Scrum. Familiarity with version control systems like Git. Strong problem-solving skills and attention to detail. Ability to work collaboratively in a remote team environment.",
+  "file_info": {
+    "filename": "Anas_Aouini_CV (12).pdf",
+    "file_size_bytes": 44598,
+    "links_found": 3,
+    "processing_method": "PDF visual analysis + extracted links"
+  }
+}

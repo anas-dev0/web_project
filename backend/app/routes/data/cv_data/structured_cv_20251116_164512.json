@@ -1,0 +1,156 @@
+{
+  "timestamp": "2025-11-16T16:45:12.502009",
+  "structured_cv": {
+    "summary": "Freshman ICT engineering student at the Higher School Of Communication Of Tunis with a deep interest in Artificial Intelligence and Machine Learning. Driven by curiosity and innovation, I'm actively delving into emerging AI technologies and modern machine learning methodologies.",
+    "contact": {
+      "name": "MOHAMED AMINE MSADDAK",
+      "email": "mohamedamine.msaddak@supcom.tn",
+      "phone": "+21650767482",
+      "location": "Ariana, Tunisia",
+      "linkedin": "https://www.linkedin.com/in/mohamed-amine-msaddak",
+      "github": "Not provided",
+      "portfolio": "Not provided"
+    },
+    "experience": [],
+    "education": [
+      {
+        "id": "edu_1",
+        "degree": "ICT Engineering Degree",
+        "institution": "Higher School Of Communication Of Tunis",
+        "location": "Ariana, Tunisia",
+        "startDate": "Sep. 2024",
+        "endDate": "Present",
+        "gpa": "Not provided",
+        "description": "Relevant Coursework: Telecommunication Networks, Artificial Intelligence and Big Data.",
+        "achievements": []
+      },
+      {
+        "id": "edu_2",
+        "degree": "Pre-Engineering Studies",
+        "institution": "Preparatory Institute for Engineering Studies of Monastir",
+        "location": "Monastir, Tunisia",
+        "startDate": "Sep 2022",
+        "endDate": "Jun. 2024",
+        "gpa": "Not provided",
+        "description": "Ranked: 24/787",
+        "achievements": []
+      },
+      {
+        "id": "edu_3",
+        "degree": "Secondary Education",
+        "institution": "Ibn Sina High School",
+        "location": "Mahdia, Tunisia",
+        "startDate": "Sep. 2018",
+        "endDate": "Jun. 2022",
+        "gpa": "16.92/20",
+        "description": "Technical Sciences Baccalaureate: Score: 16.92/20",
+        "achievements": []
+      }
+    ],
+    "skills": {
+      "technical": [
+        "Python",
+        "C",
+        "C++",
+        "MATLAB",
+        "Linear Algebra",
+        "Advanced calculus",
+        "Probability & Probability Distributions",
+        "Optimization Techniques",
+        "Descriptive Statistics",
+        "Data Visualization",
+        "Machine Learning",
+        "Deep Learning",
+        "NLP",
+        "LLMs",
+        "SQL",
+        "Network Telecommunications",
+        "ML",
+        "DL",
+        "Database Systems",
+        "Development Tools & Frameworks",
+        "AI & Machine Learning Frameworks",
+        "Database Management & Data Warehousing",
+        "UML"
+      ],
+      "languages": [
+        "English (upper intermediate)",
+        "French (intermediate)",
+        "Arabic (Native Language)",
+        "Romanian (beginner)"
+      ],
+      "tools": [],
+      "soft_skills": [],
+      "other": []
+    },
+    "projects": [],
+    "certifications": [
+      {
+        "id": "cert_1",
+        "name": "NVIDIA Deep Learning Fundamentals",
+        "issuer": "NVIDIA",
+        "date": "Not provided",
+        "credential": "Not provided"
+      },
+      {
+        "id": "cert_2",
+        "name": "Cisco CCNA1",
+        "issuer": "Cisco",
+        "date": "Not provided",
+        "credential": "Not provided"
+      },
+      {
+        "id": "cert_3",
+        "name": "MATLAB Fundamentals",
+        "issuer": "Not provided",
+        "date": "Not provided",
+        "credential": "Not provided"
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [
+      {
+        "id": "act_1",
+        "organization": "IEEE Sup'Com",
+        "title": "Member",
+        "startDate": "Sep. 2024",
+        "endDate": "Present",
+        "description": "Not provided"
+      },
+      {
+        "id": "act_2",
+        "organization": "Google DSC Sup'Com",
+        "title": "Member",
+        "startDate": "Sep. 2024",
+        "endDate": "Present",
+        "description": "Not provided"
+      },
+      {
+        "id": "act_3",
+        "organization": "Team Sup'Com",
+        "title": "Member",
+        "startDate": "Sep. 2024",
+        "endDate": "Present",
+        "description": "Not provided"
+      }
+    ],
+    "volunteer": [],
+    "other_sections": {
+      "Interests": [
+        {
+          "id": "other_1",
+          "content": "Sports, Gaming and Photography"
+        }
+      ]
+    }
+  },
+  "original_text": "Processed from file",
+  "job_description": "About the job\r\n\"We take the energy transition to the cities!\" - With your help?\r\nWe believe that the energy transition doesn't have to be complicated. We offer municipalities, grid operators and energy suppliers the necessary decision-making and data basis for forward-looking planning of energy systems.\r\nFor the support in the field of Datascience we offer you a student position or an internship.\r\nAufgaben\r\n\r\nRead, pre-process and clean data sets.\r\n\r\nAnalyze data using statistical methods, energy models and machine learning techniques.\r\n\r\nCreate and validate energy models.\r\n\r\nSupport decision-making in energy based on data.\r\n\r\n\r\nQualifikation\r\n\r\nYou love Python and aim for clean code.\r\n\r\nYou are passionate about datascience.\r\n\r\nYou work independently on challenging tasks.\r\n\r\nYou study something connected with energy or computer science.\r\n\r\nYou are a proactive team player who is not afraid to take initiative to improve things.\r\n\r\nYou look forward to bringing in your own ideas, implementing them and learning a lot.\r\n\r\n\r\nBenefits\r\n\r\nFlexible working: Whether you are an early bird or a late starter, you can schedule your working hours flexibly.\r\n\r\nFair payment: We offer an attractive salary package.\r\n\r\nGreat workplace: We work in a state-of-the-art office with top equipment, located in Freiburg.\r\n\r\nTeam spirit: Both in your daily work as well as in regular after-work activities or company outings - you can look forward to a team of full-time employees and other working students in which you are fully integrated and enjoy your work from the very beginning.\r\n\r\nCareer perspectives: Work in a sustainable, socially relevant and absolutely promising field.\r\n\r\nPersonal training and development opportunities: We offer you the opportunity to quickly take on responsibility in projects as part of a strong team and to grow in new and exciting activities.\r\n\r\n\r\n\"But why exactly greenventory?\"\r\nTogether with us, you have the opportunity to realise projects in an ambitious team that will help shape the future. Through your work, you'll make an important contribution to advancing the energy transition and paving the way towards climate neutrality.\r\nSounds good? Apply now!",
+  "file_info": {
+    "filename": "Amine-CV.pdf",
+    "file_size_bytes": 272154,
+    "links_found": 3,
+    "processing_method": "PDF visual analysis + extracted links"
+  }
+}

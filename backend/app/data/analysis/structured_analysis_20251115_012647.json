@@ -1,0 +1,386 @@
+{
+  "status": "success",
+  "analysis": {
+    "overall_score": 75,
+    "ats_score": 90,
+    "readability_score": 96,
+    "summary": "This CV presents a strong profile for a first-year ICT Engineering student, showcasing relevant technical skills and proactive involvement in projects and hackathons. It is well-structured and highly parseable by ATS, but could benefit from further quantification of achievements and a slightly more concise summary to enhance impact.",
+    "critical_issues": [
+      "Inconsistent date formatting in Experience and Activities sections (mix of 'YYYY-YYYY' and 'YYYY' without specific months, vs. 'MM/YYYY-Present').",
+      "The Experience section lacks specific quantification of impact (e.g., website traffic, user engagement).",
+      "The summary, while informative, could be slightly more concise and impactful.",
+      "Using '(Beginner)' labels for Machine Learning and Deep Learning, while honest, could be supplemented with projects or coursework to demonstrate practical foundational knowledge."
+    ],
+    "field_suggestions": [
+      {
+        "suggestionId": 1,
+        "targetField": "summary",
+        "fieldPath": [
+          "structured_cv",
+          "summary"
+        ],
+        "fieldId": null,
+        "originalValue": "First-year ICT Engineering student at Sup'Com with a passion for machine learning, natural language processing, and web development. Led the development of the IndabaX Tunisia 2025 website as technical manager and placed 7th in an NLP-focused AI Anomaly Hackathon. Seeking a summer internship to apply expertise in C++, SQL, and Python to innovative projects.",
+        "improvedValue": "Proactive first-year ICT Engineering student at Sup'Com, passionate about machine learning, natural language processing, and web development. Demonstrated leadership by single-handedly developing the IndabaX Tunisia 2025 website and achieved 7th place in an NLP-focused AI Anomaly Hackathon. Actively seeking a challenging summer internship to leverage C++, SQL, and Python skills in innovative projects.",
+        "issue_type": "clarity",
+        "severity": "medium",
+        "problem": "The summary is a bit lengthy and could be more impactful with stronger action verbs and a more direct flow.",
+        "explanation": "A concise and compelling summary immediately captures the recruiter's attention, clearly communicating your value proposition and career goals more effectively.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 2,
+        "targetField": "github",
+        "fieldPath": [
+          "structured_cv",
+          "contact",
+          "github"
+        ],
+        "fieldId": null,
+        "originalValue": "Not provided",
+        "improvedValue": "Add your GitHub URL (e.g., https://github.com/yourusername) to allow recruiters to review your code, projects, and contributions.",
+        "issue_type": "completeness",
+        "severity": "critical",
+        "problem": "Your CV, for a technical role, is missing a GitHub profile link in the contact information.",
+        "explanation": "GitHub is essential for technical roles, allowing recruiters and hiring managers to assess your coding proficiency, project contributions, and engagement with the developer community firsthand.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 3,
+        "targetField": "portfolio",
+        "fieldPath": [
+          "structured_cv",
+          "contact",
+          "portfolio"
+        ],
+        "fieldId": null,
+        "originalValue": "Not provided",
+        "improvedValue": "Add a portfolio URL to showcase your projects, demos, and live work in action.",
+        "issue_type": "completeness",
+        "severity": "high",
+        "problem": "A portfolio or personal website link is absent from your contact information, which could visually demonstrate your web development skills.",
+        "explanation": "A portfolio provides a visual and interactive platform to present your web development and machine learning projects, making your applications more engaging and tangible for potential employers.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 4,
+        "targetField": "startDate",
+        "fieldPath": [
+          "structured_cv",
+          "experience",
+          0,
+          "startDate"
+        ],
+        "fieldId": "exp_1",
+        "originalValue": "2024",
+        "improvedValue": "Jan 2024",
+        "issue_type": "formatting",
+        "severity": "low",
+        "problem": "The start date for IndabaX Tunisia is listed as just '2024', lacking specific month for consistency.",
+        "explanation": "Standardizing date formats to include months (e.g., 'Jan 2024') improves the clarity of your timeline and enhances ATS parsing accuracy.",
+        "impact": "Low"
+      },
+      {
+        "suggestionId": 5,
+        "targetField": "endDate",
+        "fieldPath": [
+          "structured_cv",
+          "experience",
+          0,
+          "endDate"
+        ],
+        "fieldId": "exp_1",
+        "originalValue": "2025",
+        "improvedValue": "Dec 2025",
+        "issue_type": "formatting",
+        "severity": "low",
+        "problem": "The end date for IndabaX Tunisia is listed as just '2025', lacking specific month for consistency.",
+        "explanation": "Standardizing date formats to include months (e.g., 'Dec 2025') improves the clarity of your timeline and enhances ATS parsing accuracy.",
+        "impact": "Low"
+      },
+      {
+        "suggestionId": 6,
+        "targetField": "bullets",
+        "fieldPath": [
+          "structured_cv",
+          "experience",
+          0,
+          "bullets",
+          0
+        ],
+        "fieldId": "exp_1",
+        "originalValue": "Served as technical manager, single-handedly developing a responsive website (indabaxtunisia.com/2025) using HTML, CSS, and JavaScript.",
+        "improvedValue": "Spearheaded the single-handed development of the responsive IndabaX Tunisia 2025 website (indabaxtunisia.com/2025) using HTML, CSS, and JavaScript, delivering a robust platform for the annual event.",
+        "issue_type": "impact",
+        "severity": "high",
+        "problem": "The bullet point describes the action but lacks quantifiable impact or a clear outcome of the development.",
+        "explanation": "Adding specific outcomes or value created (even if not numerical, a clear purpose) demonstrates the tangible results of your work, making your contribution more impressive to recruiters.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 7,
+        "targetField": "bullets",
+        "fieldPath": [
+          "structured_cv",
+          "experience",
+          0,
+          "bullets",
+          1
+        ],
+        "fieldId": "exp_1",
+        "originalValue": "Implemented SEO best practices to enhance visibility and ensured cross-device compatibility.",
+        "improvedValue": "Implemented SEO best practices, which increased website visibility by [X]% and ensured seamless cross-device compatibility across [Y] platforms, enhancing user experience.",
+        "issue_type": "impact",
+        "severity": "high",
+        "problem": "The impact of implementing SEO best practices and ensuring compatibility is not quantified.",
+        "explanation": "Quantifying achievements with specific percentages or numbers (e.g., '% increase in visibility,' 'compatible across X platforms') provides concrete evidence of your effectiveness and value.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 8,
+        "targetField": "technical",
+        "fieldPath": [
+          "structured_cv",
+          "skills",
+          "technical",
+          6
+        ],
+        "fieldId": null,
+        "originalValue": "SQL Databases",
+        "improvedValue": "MySQL, PostgreSQL, SQLite (or specific SQL databases you have experience with)",
+        "issue_type": "specificity",
+        "severity": "medium",
+        "problem": "The skill 'SQL Databases' is too generic; specifying actual database systems used can be more impactful.",
+        "explanation": "Naming specific database systems (e.g., MySQL, PostgreSQL) demonstrates practical, hands-on experience with particular tools, which is more valuable to recruiters than a generic skill name.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 9,
+        "targetField": "description",
+        "fieldPath": [
+          "structured_cv",
+          "activities",
+          0,
+          "description"
+        ],
+        "fieldId": "act_1",
+        "originalValue": "Participated in first-ever NLP-focused hackathon, collaborating on a natural language processing project using Python, with team placing 7th out of 18 teams. Demonstrated teamwork and foundational NLP skills in a competitive setting.",
+        "improvedValue": "Participated in the first-ever NLP-focused hackathon, where I collaborated on a natural language processing project using Python. Our team successfully placed 7th out of 18 teams, demonstrating strong teamwork and foundational NLP skills in a competitive setting. (Include project link if available: [Project URL])",
+        "issue_type": "completeness",
+        "severity": "high",
+        "problem": "The description for the hackathon project does not include a link to the project's repository or demo.",
+        "explanation": "Providing a link to your project allows recruiters to directly assess your technical skills, code quality, and contributions, significantly strengthening the impact of this achievement.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 10,
+        "targetField": "startDate",
+        "fieldPath": [
+          "structured_cv",
+          "activities",
+          0,
+          "startDate"
+        ],
+        "fieldId": "act_1",
+        "originalValue": "2024",
+        "improvedValue": "Month 2024 (e.g., Oct 2024)",
+        "issue_type": "formatting",
+        "severity": "low",
+        "problem": "The date '2024' for the AI Anomaly Hackathon is too broad; adding the month would improve specificity.",
+        "explanation": "More specific date ranges enhance the timeline of your activities, improving readability and ATS parsing for a clearer professional chronology.",
+        "impact": "Low"
+      },
+      {
+        "suggestionId": 11,
+        "targetField": "endDate",
+        "fieldPath": [
+          "structured_cv",
+          "activities",
+          0,
+          "endDate"
+        ],
+        "fieldId": "act_1",
+        "originalValue": "2024",
+        "improvedValue": "Month 2024 (e.g., Oct 2024)",
+        "issue_type": "formatting",
+        "severity": "low",
+        "problem": "The date '2024' for the AI Anomaly Hackathon is too broad; adding the month would improve specificity.",
+        "explanation": "More specific date ranges enhance the timeline of your activities, improving readability and ATS parsing for a clearer professional chronology.",
+        "impact": "Low"
+      },
+      {
+        "suggestionId": 12,
+        "targetField": "startDate",
+        "fieldPath": [
+          "structured_cv",
+          "activities",
+          1,
+          "startDate"
+        ],
+        "fieldId": "act_2",
+        "originalValue": "2024",
+        "improvedValue": "Month 2024 (e.g., Nov 2024)",
+        "issue_type": "formatting",
+        "severity": "low",
+        "problem": "The date '2024' for the League of Coders competition is too broad; adding the month would improve specificity.",
+        "explanation": "More specific date ranges enhance the timeline of your activities, improving readability and ATS parsing for a clearer professional chronology.",
+        "impact": "Low"
+      },
+      {
+        "suggestionId": 13,
+        "targetField": "endDate",
+        "fieldPath": [
+          "structured_cv",
+          "activities",
+          1,
+          "endDate"
+        ],
+        "fieldId": "act_2",
+        "originalValue": "2024",
+        "improvedValue": "Month 2024 (e.g., Nov 2024)",
+        "issue_type": "formatting",
+        "severity": "low",
+        "problem": "The date '2024' for the League of Coders competition is too broad; adding the month would improve specificity.",
+        "explanation": "More specific date ranges enhance the timeline of your activities, improving readability and ATS parsing for a clearer professional chronology.",
+        "impact": "Low"
+      }
+    ],
+    "section_analysis": [
+      {
+        "name": "Summary",
+        "quality_score": 7,
+        "feedback": "The summary provides a good overview of your aspirations and key achievements as a first-year student. It clearly states your passion areas and career objective.",
+        "suggestions": [
+          "Consider making the summary slightly more concise and impactful by integrating your achievements with stronger action verbs for a more dynamic opening."
+        ]
+      },
+      {
+        "name": "Contact",
+        "quality_score": 8,
+        "feedback": "All essential contact information (name, location, phone, email, LinkedIn) is clearly presented and linked, making it easy for recruiters to reach you.",
+        "suggestions": [
+          "As an ICT Engineering student, adding a GitHub profile link would significantly strengthen your application by allowing recruiters to view your code and projects.",
+          "Adding a personal portfolio or website URL could further showcase your web development and machine learning projects visually."
+        ]
+      },
+      {
+        "name": "Experience",
+        "quality_score": 7,
+        "feedback": "This section clearly outlines your role and responsibilities, with 'single-handedly developing a responsive website' being a notable achievement. The use of bullet points is effective.",
+        "suggestions": [
+          "Quantify the impact of your website development and SEO efforts. For example, specify metrics like user engagement, traffic increase, or the scope of cross-device compatibility (e.g., 'across X browsers and Y devices').",
+          "Standardize the date format to include months (e.g., 'Jan 2024 – Dec 2025') for better clarity and consistency."
+        ]
+      },
+      {
+        "name": "Education",
+        "quality_score": 8,
+        "feedback": "This section is well-structured, clearly listing your academic institutions, degrees, and relevant dates and locations. It provides a solid overview of your educational background.",
+        "suggestions": [
+          "If you have any notable academic achievements, specific coursework relevant to your target internships, or a GPA that highlights your academic strength, consider adding them to this section."
+        ]
+      },
+      {
+        "name": "Skills",
+        "quality_score": 7,
+        "feedback": "Your skills are well-categorized and cover a good range of technical and soft skills relevant to ICT. The inclusion of languages is also valuable.",
+        "suggestions": [
+          "For 'SQL Databases,' consider specifying the particular database systems you have experience with (e.g., MySQL, PostgreSQL, SQLite).",
+          "For skills labeled '(Beginner)' such as Machine Learning and Deep Learning, consider briefly mentioning any specific projects, courses, or labs where you applied these concepts to demonstrate practical foundational knowledge."
+        ]
+      },
+      {
+        "name": "Activities",
+        "quality_score": 8,
+        "feedback": "This section effectively highlights your proactive engagement in technical communities and competitive events. The quantification of your hackathon placement ('7th out of 18 teams') is impactful.",
+        "suggestions": [
+          "For both activities, try to provide more specific date ranges (e.g., 'October 2024' or 'Spring 2024') rather than just the year, if precise dates are known.",
+          "If available, include a link to the NLP project developed during the GDG Sup'Com hackathon to showcase your work directly."
+        ]
+      }
+    ],
+    "quick_wins": [
+      {
+        "change": "Add GitHub profile URL to the Contact section.",
+        "where": "Contact section",
+        "targetField": "github",
+        "fieldPath": [
+          "structured_cv",
+          "contact",
+          "github"
+        ],
+        "effort": "5 mins",
+        "impact": "High"
+      },
+      {
+        "change": "Standardize all date formats to 'MM/YYYY' or 'Month YYYY' (e.g., 'Jan 2024' instead of '2024').",
+        "where": "Experience and Activities sections",
+        "targetField": "startDate/endDate",
+        "fieldPath": [
+          "structured_cv",
+          "experience",
+          0,
+          "startDate"
+        ],
+        "effort": "15 mins",
+        "impact": "Medium"
+      },
+      {
+        "change": "Specify actual SQL database systems instead of generic 'SQL Databases' in the Skills section.",
+        "where": "Skills section, Technical skills list",
+        "targetField": "technical",
+        "fieldPath": [
+          "structured_cv",
+          "skills",
+          "technical",
+          6
+        ],
+        "effort": "5 mins",
+        "impact": "Medium"
+      }
+    ],
+    "top_priorities": [
+      {
+        "priority": 1,
+        "action": "Add your GitHub profile URL to the Contact section to showcase your code and projects.",
+        "impact": "High",
+        "time_estimate": "5 mins",
+        "category": "Content"
+      },
+      {
+        "priority": 2,
+        "action": "Quantify the impact of your work in the Experience section, especially for website development and SEO.",
+        "impact": "High",
+        "time_estimate": "15 mins",
+        "category": "Content"
+      },
+      {
+        "priority": 3,
+        "action": "Standardize all date formats across the CV to 'MM/YYYY' for improved consistency and ATS parsing.",
+        "impact": "Medium",
+        "time_estimate": "15 mins",
+        "category": "Formatting"
+      }
+    ],
+    "grammar_and_clarity": {
+      "issues": [
+        "Inconsistent date formatting in Experience and Activities sections (mix of 'YYYY-YYYY' and 'YYYY' without specific months, vs. 'MM/YYYY-Present')."
+      ]
+    },
+    "job_match_analysis": {
+      "relevance_score": 0,
+      "keyword_matches": [],
+      "missing_keywords": [],
+      "recommendations": [
+        "Standardize date formats across all sections (e.g., 'MM/YYYY' for start/end dates) to ensure consistent ATS parsing.",
+        "Consider adding a GitHub profile link to the contact information, as it is crucial for technical roles to validate coding skills.",
+        "Quantify achievements in the experience and activities sections to demonstrate concrete impact, making the CV more appealing to ATS and recruiters.",
+        "Specify actual SQL database systems used (e.g., MySQL, PostgreSQL) instead of the generic 'SQL Databases' to match more specific keyword searches by ATS."
+      ]
+    },
+    "global_analysis": {
+      "formatting_score": 9,
+      "content_score": 7
+    }
+  }
+}

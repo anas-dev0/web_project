@@ -1,0 +1,470 @@
+{
+  "status": "success",
+  "analysis": {
+    "overall_score": 60,
+    "ats_score": 75,
+    "readability_score": 92,
+    "summary": "This CV presents a motivated first-year engineering student with a good foundation in technical skills and relevant experiences. Key strengths include a clear summary and specific project achievements. However, the CV could benefit from enhanced quantification, more detailed descriptions of skill development, and better alignment with specific job requirements. The structure is generally clear and parsable.",
+    "critical_issues": [
+      "Inconsistent date format in Experience section ('2024-2025' vs. specific start/end dates elsewhere).",
+      "Some skills are listed as 'Beginner' without context on how they are being developed.",
+      "Lack of specific metrics for the 'League of Coders' activity."
+    ],
+    "field_suggestions": [
+      {
+        "suggestionId": 1,
+        "targetField": "contact",
+        "fieldPath": [
+          "contact",
+          "github"
+        ],
+        "fieldId": "contact",
+        "originalValue": "https://github.com/github",
+        "improvedValue": "Veuillez remplacer l'URL générique de GitHub par votre profil personnel (par exemple, https://github.com/votrenomutilisateur) afin de permettre aux recruteurs d'examiner vos projets et contributions techniques.",
+        "issue_type": "formatting",
+        "severity": "critical",
+        "problem": "L'URL de GitHub fournie est générique et ne pointe pas vers le profil du candidat.",
+        "explanation": "Un profil GitHub actif est essentiel pour les postes techniques afin de démontrer les compétences en programmation, la qualité du code et l'engagement dans des projets.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 2,
+        "targetField": "summary",
+        "fieldPath": [
+          "summary"
+        ],
+        "fieldId": "summary",
+        "originalValue": "Highly motivated First-year ICT Engineering student at Sup'Com, passionate about machine learning, natural language processing, and web development. Successfully led the development of the IndabaX Tunisia 2025 website as technical manager and achieved 7th place in an NLP-focused AI Anomaly Hackathon. Eager to leverage expertise in C++, SQL, and Python in a challenging summer internship.",
+        "improvedValue": "Highly motivated First-year ICT Engineering student at Sup'Com, passionate about machine learning, natural language processing, and frontend web development. Successfully led the development of the IndabaX Tunisia 2025 website as technical manager and achieved 7th place in an NLP-focused AI Anomaly Hackathon. Eager to leverage expertise in C++, SQL, Python, and frontend technologies in a challenging summer internship.",
+        "issue_type": "keyword",
+        "severity": "high",
+        "problem": "Le résumé ne mentionne pas explicitement le développement frontend, ce qui est crucial pour le poste de développeur frontend.",
+        "explanation": "L'ajout de termes comme 'frontend web development' aligne directement le résumé avec les exigences du poste et attire l'attention des recruteurs.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 3,
+        "targetField": "experience",
+        "fieldPath": [
+          "experience",
+          0,
+          "description"
+        ],
+        "fieldId": "exp_1",
+        "originalValue": "Served as technical manager, single-handedly developing a responsive website (indabaxtunisia.com/2025) using HTML, CSS, and JavaScript. Implemented SEO best practices to enhance visibility and ensured cross-device compatibility.",
+        "improvedValue": "Served as technical manager, single-handedly developing a responsive website (indabaxtunisia.com/2025) using HTML, CSS, and JavaScript. Achieved [quantifiable metric, e.g., X% increase in user engagement/traffic] and ensured cross-device compatibility through implemented SEO best practices.",
+        "issue_type": "impact",
+        "severity": "high",
+        "problem": "La description de l'expérience manque de quantification et de résultats mesurables.",
+        "explanation": "Les recruteurs recherchent des réalisations concrètes. Quantifier les succès rend l'expérience plus percutante et démontre la valeur apportée.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 4,
+        "targetField": "skills",
+        "fieldPath": [
+          "skills",
+          "technical"
+        ],
+        "fieldId": "skills",
+        "originalValue": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Flask",
+          "Python",
+          "C++",
+          "SQL Databases",
+          "Machine Learning (Beginner)",
+          "Deep Learning (Beginner)"
+        ],
+        "improvedValue": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Flask",
+          "Python",
+          "C++",
+          "SQL Databases",
+          "Machine Learning (Beginner, applied in Project X)",
+          "Deep Learning (Beginner, applied in Project Y)",
+          "React.js",
+          "TypeScript",
+          "Remix (basic understanding)"
+        ],
+        "issue_type": "keyword",
+        "severity": "high",
+        "problem": "Les compétences 'React.js' et 'TypeScript' requises par le poste ne sont pas listées dans la section 'Compétences techniques'.",
+        "explanation": "Il est crucial d'inclure les mots-clés pertinents pour le poste ciblé afin de passer les filtres ATS et d'attirer l'attention des recruteurs. L'ajout de 'Remix' est également un plus.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 5,
+        "targetField": "skills",
+        "fieldPath": [
+          "skills",
+          "tools"
+        ],
+        "fieldId": "skills",
+        "originalValue": [],
+        "improvedValue": [
+          "Git",
+          "Vite/Webpack (familiarity)",
+          "REST APIs (basic understanding)"
+        ],
+        "issue_type": "keyword",
+        "severity": "medium",
+        "problem": "La section 'Outils' est vide et des outils mentionnés dans la description du poste manquent.",
+        "explanation": "Le poste mentionne spécifiquement Git, les outils de build (Vite/Webpack) et les REST APIs. Les lister ici démontre une connaissance pertinente.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 6,
+        "targetField": "activities",
+        "fieldPath": [
+          "activities",
+          1,
+          "description"
+        ],
+        "fieldId": "act_2",
+        "originalValue": "Successfully competed in a competitive programming contest, mastering algorithmic challenges in areas such as data structures and dynamic programming using C++ and Python. This significantly enhanced problem-solving abilities and optimized coding efficiency under strict time constraints.",
+        "improvedValue": "Successfully competed in the 'League of Coders' contest, mastering algorithmic challenges in areas such as data structures and dynamic programming using C++ and Python. Achieved [e.g., completion of X problems within time limits, ranking in top Y%] which significantly enhanced problem-solving abilities and optimized coding efficiency.",
+        "issue_type": "impact",
+        "severity": "medium",
+        "problem": "La description de l'activité 'League of Coders' manque de quantification.",
+        "explanation": "Ajouter des métriques spécifiques pour cette activité démontrera l'étendue des compétences et des réalisations.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 7,
+        "targetField": "activities",
+        "fieldPath": [
+          "activities",
+          0,
+          "description"
+        ],
+        "fieldId": "act_1",
+        "originalValue": "Collaborated effectively in the first-ever NLP-focused hackathon, developing a natural language processing project using Python and securing 7th place out of 18 competitive teams. This experience refined teamwork and foundational NLP skills in a high-pressure, competitive setting.",
+        "improvedValue": "Collaborated effectively in the first-ever NLP-focused hackathon, developing a natural language processing project using Python. Secured 7th place out of 18 competitive teams, demonstrating strong teamwork and foundational NLP skills in a high-pressure, competitive setting. [Mention specific NLP techniques or libraries used, if applicable].",
+        "issue_type": "clarity",
+        "severity": "low",
+        "problem": "La description est bonne mais pourrait être enrichie avec des détails techniques sur le projet NLP.",
+        "explanation": "Mentionner des détails techniques spécifiques sur le projet de programmation neurolinguistique (NLP) peut renforcer la crédibilité et montrer une compréhension plus approfondie.",
+        "impact": "Low"
+      },
+      {
+        "suggestionId": 8,
+        "targetField": "experience",
+        "fieldPath": [
+          "experience",
+          0,
+          "title"
+        ],
+        "fieldId": "exp_1",
+        "originalValue": "Technical Manager",
+        "improvedValue": "Frontend Technical Manager (or Web Development Technical Manager)",
+        "issue_type": "keyword",
+        "severity": "medium",
+        "problem": "Le titre du poste ne reflète pas directement l'aspect frontend du développement web mentionné dans la description.",
+        "explanation": "Ajuster légèrement le titre pour inclure 'Frontend' ou 'Web Development' le rendrait plus pertinent pour un rôle de développeur frontend.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 9,
+        "targetField": "skills",
+        "fieldPath": [
+          "skills",
+          "technical"
+        ],
+        "fieldId": "skills",
+        "originalValue": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Flask",
+          "Python",
+          "C++",
+          "SQL Databases",
+          "Machine Learning (Beginner)",
+          "Deep Learning (Beginner)"
+        ],
+        "improvedValue": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Flask",
+          "Python",
+          "C++",
+          "SQL Databases",
+          "Machine Learning",
+          "Deep Learning",
+          "React.js",
+          "TypeScript",
+          "Remix",
+          "Responsive Web Design"
+        ],
+        "issue_type": "keyword",
+        "severity": "high",
+        "problem": "Le CV ne mentionne pas explicitement 'React.js', 'TypeScript' ou 'Remix', qui sont des compétences clés pour le poste.",
+        "explanation": "Ces technologies sont explicitement demandées dans la description du poste. Leur absence dans les compétences est un manque majeur.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 10,
+        "targetField": "contact",
+        "fieldPath": [
+          "contact",
+          "portfolio"
+        ],
+        "fieldId": "contact",
+        "originalValue": "Not provided",
+        "improvedValue": "Veuillez ajouter une URL de portfolio ou de site web personnel pour présenter vos projets, démonstrations et réalisations concrètes, notamment dans le développement web.",
+        "issue_type": "keyword",
+        "severity": "medium",
+        "problem": "L'absence d'un portfolio rend plus difficile pour les recruteurs de visualiser l'étendue du travail du candidat.",
+        "explanation": "Un portfolio est une excellente plateforme pour démontrer les compétences pratiques et les projets, en particulier pour les rôles de développement.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 11,
+        "targetField": "experience",
+        "fieldPath": [
+          "experience",
+          0,
+          "description"
+        ],
+        "fieldId": "exp_1",
+        "originalValue": "Served as technical manager, single-handedly developing a responsive website (indabaxtunisia.com/2025) using HTML, CSS, and JavaScript. Implemented SEO best practices to enhance visibility and ensured cross-device compatibility.",
+        "improvedValue": "Served as technical manager, single-handedly developing a responsive website (indabaxtunisia.com/2025) using HTML, CSS, and JavaScript. Key achievements include [mention specific achievement, e.g., improving page load times by X%, ensuring responsiveness across Y devices, achieving Z rank in search results]. Implemented SEO best practices to enhance visibility.",
+        "issue_type": "impact",
+        "severity": "medium",
+        "problem": "La description de l'expérience est factuelle mais pourrait être plus axée sur les résultats et l'impact.",
+        "explanation": "Mettre l'accent sur les réalisations et les résultats rend l'expérience plus convaincante pour les recruteurs et les ATS.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 12,
+        "targetField": "skills",
+        "fieldPath": [
+          "skills",
+          "technical"
+        ],
+        "fieldId": "skills",
+        "originalValue": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Flask",
+          "Python",
+          "C++",
+          "SQL Databases",
+          "Machine Learning (Beginner)",
+          "Deep Learning (Beginner)"
+        ],
+        "improvedValue": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Flask",
+          "Python",
+          "C++",
+          "SQL Databases",
+          "Machine Learning",
+          "Deep Learning",
+          "React.js",
+          "TypeScript",
+          "Remix",
+          "Git",
+          "Clean Code Principles",
+          "Performance Optimization",
+          "Usability Optimization"
+        ],
+        "issue_type": "keyword",
+        "severity": "high",
+        "problem": "Compétences cruciales comme 'Clean code', 'performance and usability optimization' et des technologies spécifiques comme 'React.js', 'TypeScript', 'Remix' ne sont pas mentionnées.",
+        "explanation": "Ces compétences sont explicitement requises dans la description du poste. Leur ajout est essentiel pour une candidature réussie.",
+        "impact": "High"
+      }
+    ],
+    "section_analysis": [
+      {
+        "name": "summary",
+        "quality_score": 8,
+        "feedback": "The summary is strong, clearly stating the candidate's current academic level, passion, and key achievements. It effectively sets expectations for an internship.",
+        "suggestions": [
+          "Tailor the summary slightly to include keywords from the target job description, if applying for a specific role (e.g., mentioning interest in frontend development specifically if the JD emphasizes it)."
+        ]
+      },
+      {
+        "name": "contact",
+        "quality_score": 7,
+        "feedback": "All essential contact information is present, including phone, email, and location. LinkedIn is included, but GitHub is generic.",
+        "suggestions": [
+          "Replace the generic GitHub URL ('https://github.com/github') with the candidate's actual GitHub profile URL to showcase their work."
+        ]
+      },
+      {
+        "name": "experience",
+        "quality_score": 7,
+        "feedback": "The experience section is clear and highlights a significant role and achievement. The use of bullets makes it easy to read. However, it lacks quantification and could be more results-oriented.",
+        "suggestions": [
+          "Quantify the impact of the IndabaX website development. For example, 'Achieved X% improvement in website loading speed' or 'Managed a project with Y concurrent users'.",
+          "Add a location for the IndabaX Tunisia experience if known."
+        ]
+      },
+      {
+        "name": "education",
+        "quality_score": 8,
+        "feedback": "The education section is well-structured, listing both current and preparatory studies with clear institution names, locations, and dates. The description for the preparatory cycle is also informative.",
+        "suggestions": [
+          "For the Sup'Com degree, consider adding any relevant coursework or specializations if they align with the target job."
+        ]
+      },
+      {
+        "name": "skills",
+        "quality_score": 6,
+        "feedback": "A good range of technical and language skills is listed. However, the 'Beginner' status for ML/DL could be better contextualized with projects or learning activities. The 'Tools' category is empty.",
+        "suggestions": [
+          "Add specific tools relevant to frontend development (e.g., npm, Yarn, Babel, Webpack/Vite if used) to the 'Tools' or 'Technical' skills section.",
+          "For 'Machine Learning (Beginner)' and 'Deep Learning (Beginner)', add a brief parenthetical note or a separate project entry detailing personal projects or coursework where these skills were applied."
+        ]
+      },
+      {
+        "name": "activities",
+        "quality_score": 7,
+        "feedback": "The activities section highlights relevant participation in hackathons and competitive programming, showcasing practical application of skills. The description for the hackathon is good.",
+        "suggestions": [
+          "For the 'League of Coders' activity, add quantifiable results if possible, e.g., 'Ranked in the top X% of competitors' or 'Solved Y number of algorithmic problems'.",
+          "For both activities, explicitly mention the programming languages or technologies used, especially if they align with the target job (e.g., Python, C++)."
+        ]
+      }
+    ],
+    "quick_wins": [
+      {
+        "change": "Add candidate's personal GitHub profile URL.",
+        "where": "Contact section",
+        "targetField": "github",
+        "fieldPath": [
+          "contact",
+          "github"
+        ],
+        "effort": "5 mins",
+        "impact": "High"
+      },
+      {
+        "change": "Add 'React.js' and 'TypeScript' to the technical skills list.",
+        "where": "Skills section - Technical",
+        "targetField": "technical",
+        "fieldPath": [
+          "skills",
+          "technical"
+        ],
+        "effort": "5 mins",
+        "impact": "High"
+      },
+      {
+        "change": "Add 'Git' and 'Vite/Webpack' to the tools/technical skills list.",
+        "where": "Skills section - Technical/Tools",
+        "targetField": "technical",
+        "fieldPath": [
+          "skills",
+          "technical"
+        ],
+        "effort": "5 mins",
+        "impact": "Medium"
+      },
+      {
+        "change": "Quantify achievements in the 'IndabaX Tunisia' experience.",
+        "where": "Experience section - IndabaX Tunisia",
+        "targetField": "description",
+        "fieldPath": [
+          "experience",
+          0,
+          "description"
+        ],
+        "effort": "15 mins",
+        "impact": "High"
+      },
+      {
+        "change": "Add 'Remix' to the technical skills list.",
+        "where": "Skills section - Technical",
+        "targetField": "technical",
+        "fieldPath": [
+          "skills",
+          "technical"
+        ],
+        "effort": "5 mins",
+        "impact": "High"
+      }
+    ],
+    "top_priorities": [
+      {
+        "priority": 1,
+        "action": "Incorporate keywords and tailor descriptions to the 'Junior Frontend (React.js) Developer' job description. Focus on highlighting React, TypeScript, and any related frontend development experience.",
+        "impact": "High",
+        "time_estimate": "1 hour",
+        "category": "Keywords"
+      },
+      {
+        "priority": 2,
+        "action": "Quantify achievements in all experience and activity sections. Add numbers, percentages, or specific outcomes wherever possible.",
+        "impact": "High",
+        "time_estimate": "30 mins",
+        "category": "Content"
+      },
+      {
+        "priority": 3,
+        "action": "Add a GitHub URL to the contact section to showcase technical projects and contributions.",
+        "impact": "High",
+        "time_estimate": "5 mins",
+        "category": "ATS"
+      }
+    ],
+    "grammar_and_clarity": {
+      "issues": [
+        "Inconsistent date format in Experience section ('2024-2025' vs. specific start/end dates elsewhere)."
+      ]
+    },
+    "job_match_analysis": {
+      "relevance_score": 75,
+      "keyword_matches": [],
+      "missing_keywords": [
+        "Clean Code",
+        "Problem-Solving (2)",
+        "SQL (1)",
+        "Team Collaboration (1)",
+        "Frontend Development",
+        "TypeScript",
+        "HTML (1)",
+        "CI/CD pipelines",
+        "CSS (1)",
+        "Adaptability (1)",
+        "Python (3)",
+        "React.js",
+        "REST APIs",
+        "Performance Optimization",
+        "Usability Optimization",
+        "Machine Learning (1)",
+        "Git",
+        "Build Tools (Vite/Webpack)",
+        "JavaScript (1)",
+        "Agile Processes",
+        "E-commerce",
+        "Remix",
+        "C++ (2)",
+        "NLP (1)"
+      ],
+      "recommendations": [
+        "Incorporate 'React.js', 'TypeScript', and 'Remix' into the skills section and potentially the summary, highlighting any project experience with them.",
+        "Add 'Git' to the skills/tools section and mention its use in projects or experience.",
+        "Integrate phrases like 'clean code principles', 'performance optimization', and 'usability optimization' into descriptions of past projects or responsibilities.",
+        "If any experience involved working with 'REST APIs' or 'CI/CD pipelines', add this information.",
+        "Mention 'Frontend Development' or 'Web Development' specifically in the summary and experience descriptions to align with the job title."
+      ]
+    },
+    "global_analysis": {
+      "formatting_score": 8,
+      "content_score": 7
+    }
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "status": "success",
+  "analysis": {
+    "overall_score": 50,
+    "ats_score": 8,
+    "readability_score": 96,
+    "summary": "This CV presents a strong foundation for a first-year engineering student, showcasing ambition, leadership, and practical skills in web development and basic AI. However, it lacks depth in quantifying achievements and specific advanced technical skills relevant to a founding engineering role, which limits its overall impact. It is well-formatted and easy to read, but the content needs more detail and metrics.",
+    "critical_issues": [
+      "Lack of specific quantifiable metrics for the 'Technical Manager' role beyond development, such as traffic increase or performance improvements.",
+      "The skills section lists 'Machine Learning (Beginner)' and 'Deep Learning (Beginner)', which might be perceived as a weakness for roles requiring advanced AI expertise.",
+      "Most descriptions are single sentences, which could be expanded into bullet points to provide more detail and impact.",
+      "Absence of a dedicated 'Projects' section to showcase personal or academic technical projects with links to code repositories."
+    ],
+    "field_suggestions": [
+      {
+        "suggestionId": 1,
+        "targetField": "github",
+        "fieldPath": [
+          "contact",
+          "github"
+        ],
+        "fieldId": "Not provided",
+        "originalValue": "Not provided",
+        "improvedValue": "Add your GitHub URL (e.g., https://github.com/yourusername) to allow recruiters to review your code, projects, and contributions.",
+        "issue_type": "missing_information",
+        "severity": "high",
+        "problem": "A GitHub profile is essential for technical roles, especially for a student, to showcase practical coding experience.",
+        "explanation": "Recruiters frequently check GitHub to assess coding skills, project involvement, and commitment to software development. Its absence is a missed opportunity.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 2,
+        "targetField": "portfolio",
+        "fieldPath": [
+          "contact",
+          "portfolio"
+        ],
+        "fieldId": "Not provided",
+        "originalValue": "Not provided",
+        "improvedValue": "Add a portfolio URL to showcase your projects, demos, and live work in action, particularly for web development and AI projects.",
+        "issue_type": "missing_information",
+        "severity": "medium",
+        "problem": "There is no dedicated portfolio or personal website link, which could effectively showcase web development and AI projects.",
+        "explanation": "A portfolio provides a visual and interactive way to present projects, demonstrating capabilities beyond what text can convey.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 3,
+        "targetField": "description",
+        "fieldPath": [
+          "experience",
+          0,
+          "description"
+        ],
+        "fieldId": "exp_1",
+        "originalValue": "Served as technical manager, single-handedly developing a responsive website (indabaxtunisia.com/2025) using HTML, CSS, and JavaScript. Implemented SEO best practices to enhance visibility and ensured cross-device compatibility.",
+        "improvedValue": "Served as Technical Manager, single-handedly developing and launching a responsive website (indabaxtunisia.com/2025) using HTML, CSS, and JavaScript. Optimized site for search engines, implementing SEO best practices that led to a measurable improvement in visibility (e.g., X% increase in organic traffic) and ensuring seamless cross-device compatibility for users.",
+        "issue_type": "quantification",
+        "severity": "high",
+        "problem": "The description lacks specific quantifiable metrics for the impact of SEO best practices and website development.",
+        "explanation": "Quantifying achievements (e.g., 'X% increase in organic traffic' or 'Y improvement in search rankings') makes the accomplishment more impactful and provides concrete evidence of success.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 4,
+        "targetField": "summary",
+        "fieldPath": [
+          "structured_cv",
+          "summary"
+        ],
+        "fieldId": "summary",
+        "originalValue": "Ambitious First-year ICT Engineering student at Sup'Com, passionate about machine learning, natural language processing, and impactful web development. Demonstrated leadership as Technical Manager for the IndabaX Tunisia 2025 website and achieved 7th place in an NLP-focused AI Anomaly Hackathon. Eager to leverage strong foundational skills in C++, SQL, and Python in a challenging summer internship.",
+        "improvedValue": "Ambitious First-year ICT Engineering student at Sup'Com with a strong passion for machine learning, natural language processing, and impactful web development. Demonstrated leadership and technical prowess as Technical Manager for the IndabaX Tunisia 2025 website, alongside achieving 7th place in a competitive NLP-focused AI Anomaly Hackathon. Eager to apply and further develop foundational C++, SQL, and Python skills in a challenging summer internship.",
+        "issue_type": "clarity",
+        "severity": "medium",
+        "problem": "The summary is good but could be slightly more concise and flow better while emphasizing the technical prowess.",
+        "explanation": "A refined summary enhances readability and immediately conveys key strengths and aspirations, making a stronger first impression.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 5,
+        "targetField": "description",
+        "fieldPath": [
+          "activities",
+          0,
+          "description"
+        ],
+        "fieldId": "act_1",
+        "originalValue": "Participated in first-ever NLP-focused hackathon, collaborating on a natural language processing project using Python, with team placing 7th out of 18 teams. Demonstrated teamwork and foundational NLP skills in a competitive setting.",
+        "improvedValue": "Participated in the inaugural NLP-focused AI Anomaly Hackathon, collaborating effectively on a Python-based natural language processing project. Achieved a notable 7th place out of 18 competing teams, showcasing strong teamwork and foundational NLP skill application in a high-pressure competitive environment.",
+        "issue_type": "impact",
+        "severity": "medium",
+        "problem": "The description could use stronger action verbs and a slightly more impactful phrasing.",
+        "explanation": "Using more dynamic verbs and emphasizing achievement elevates the perception of the candidate's contribution and skill application.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 6,
+        "targetField": "description",
+        "fieldPath": [
+          "activities",
+          1,
+          "description"
+        ],
+        "fieldId": "act_2",
+        "originalValue": "Competed in a competitive programming contest, solving algorithmic challenges using C++ and Python. Enhanced problem-solving and coding efficiency under time constraints.",
+        "improvedValue": "Competed in the ENIT 'League of Coders' competitive programming contest, successfully solving complex algorithmic challenges using C++ and Python. This experience significantly enhanced problem-solving abilities and optimized coding efficiency under strict time constraints.",
+        "issue_type": "impact",
+        "severity": "medium",
+        "problem": "The description is a bit generic and could highlight the specific contest and the skills enhanced more prominently.",
+        "explanation": "Naming the specific contest adds credibility, and a clearer statement of skill enhancement makes the achievement more tangible for recruiters.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 7,
+        "targetField": "technical",
+        "fieldPath": [
+          "skills",
+          "technical"
+        ],
+        "fieldId": "skills_technical",
+        "originalValue": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Flask",
+          "Python",
+          "C++",
+          "SQL Databases",
+          "Machine Learning (Beginner)",
+          "Deep Learning (Beginner)"
+        ],
+        "improvedValue": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Flask",
+          "Python",
+          "C++",
+          "SQL",
+          "Git",
+          "Machine Learning (Scikit-learn, Pandas)",
+          "Deep Learning (TensorFlow/Keras Basics)"
+        ],
+        "issue_type": "detail",
+        "severity": "medium",
+        "problem": "The 'Beginner' labels for ML/DL are vague. Missing common development tools like Git. 'SQL Databases' can be concise as 'SQL'.",
+        "explanation": "Providing specific frameworks or libraries for 'Beginner' skills offers more concrete evidence of learning. Including essential tools like Git is expected for any technical role. Conciseness in skill names improves readability.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 8,
+        "targetField": "other_sections",
+        "fieldPath": [
+          "structured_cv",
+          "other_sections"
+        ],
+        "fieldId": "other_sections",
+        "originalValue": {},
+        "improvedValue": {
+          "Projects": [
+            {
+              "id": "proj_1",
+              "name": "NLP Anomaly Detection Project (from Hackathon)",
+              "description": "Developed a natural language processing model in Python to identify anomalies in text data. Collaborated in a team, leveraging foundational NLP techniques and achieving a top-tier placement (7th out of 18 teams).",
+              "technologies": [
+                "Python",
+                "Natural Language Processing (NLP)",
+                "Machine Learning"
+              ],
+              "link": "Add GitHub URL"
+            }
+          ]
+        },
+        "issue_type": "structure",
+        "severity": "high",
+        "problem": "Valuable project work from the hackathon is buried under 'Activities' and lacks a dedicated section with a link.",
+        "explanation": "A dedicated 'Projects' section allows for detailed descriptions of technical work, highlighting problem-solving, implementation, and specific technologies. Links to repositories are crucial for technical roles.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 9,
+        "targetField": "link",
+        "fieldPath": [
+          "other_sections",
+          "Projects",
+          0,
+          "link"
+        ],
+        "fieldId": "proj_1",
+        "originalValue": "Add GitHub URL",
+        "improvedValue": "Add the GitHub repository URL for this project so reviewers can inspect the implementation, code quality, and contributions.",
+        "issue_type": "missing_information",
+        "severity": "high",
+        "problem": "The NLP Anomaly Detection Project, likely a significant technical undertaking, is missing a link to its repository.",
+        "explanation": "Providing a link to your project's code allows recruiters and hiring managers to delve into your technical capabilities, understand your thought process, and verify your contributions, which is critical for technical roles.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 10,
+        "targetField": "description",
+        "fieldPath": [
+          "education",
+          1,
+          "description"
+        ],
+        "fieldId": "edu_2",
+        "originalValue": "Not provided",
+        "improvedValue": "Completed a rigorous preparatory cycle focused on advanced mathematics, physics, and fundamental engineering principles, building a strong analytical and problem-solving foundation for future engineering studies.",
+        "issue_type": "clarity",
+        "severity": "low",
+        "problem": "The description for the preparatory cycle is generic, simply repeating the focus.",
+        "explanation": "Adding a sentence that highlights the outcome or the value derived from this preparatory cycle can strengthen the education section.",
+        "impact": "Low"
+      }
+    ],
+    "section_analysis": [
+      {
+        "name": "Professional Summary",
+        "quality_score": 7,
+        "feedback": "The summary is clear and highlights key passions and achievements. It effectively positions the candidate as an ambitious first-year student. However, it could benefit from slightly more specific examples of the 'impactful web development' or the 'strong foundational skills'.",
+        "suggestions": [
+          "Consider adding a specific web development project or a more concrete example of how foundational skills were applied, e.g., 'Eager to leverage strong foundational skills in C++, SQL, and Python, demonstrated through competitive programming achievements, in a challenging summer internship.'"
+        ]
+      },
+      {
+        "name": "Experience",
+        "quality_score": 6,
+        "feedback": "The 'Technical Manager' role is impressive for a first-year student and showcases leadership and full-stack development. Stating 'single-handedly developing a responsive website' is a strong point. However, the description lacks specific metrics for the 'SEO best practices' or the website's performance/reach.",
+        "suggestions": [
+          "Quantify the impact of the SEO best practices. For example, 'Implemented SEO best practices, resulting in X% increase in organic traffic or Y search ranking improvement.'",
+          "Consider detailing the complexity or features of the developed website to further emphasize the technical skills involved."
+        ]
+      },
+      {
+        "name": "Education",
+        "quality_score": 8,
+        "feedback": "This section is well-structured and clearly outlines the educational background. The 'Preparatory Cycle' description provides good context for the foundational knowledge. Dates and locations are clear.",
+        "suggestions": [
+          "If applicable and noteworthy, consider adding any academic achievements, awards, or significant coursework relevant to the target roles."
+        ]
+      },
+      {
+        "name": "Skills",
+        "quality_score": 7,
+        "feedback": "The skills are well-categorized. Listing specific technical skills and languages is good. Including 'Beginner' for Machine Learning and Deep Learning is honest but might be perceived as a limitation for advanced AI roles.",
+        "suggestions": [
+          "For 'Machine Learning (Beginner)' and 'Deep Learning (Beginner)', consider listing specific frameworks (e.g., TensorFlow, PyTorch) or tools (e.g., Scikit-learn) you have used to give more substance to these beginner skills.",
+          "If you have experience with any version control systems (e.g., Git), add it to the technical skills."
+        ]
+      },
+      {
+        "name": "Activities",
+        "quality_score": 7,
+        "feedback": "Both activities demonstrate practical application of skills, teamwork, and competitive drive. The hackathon result ('7th out of 18 teams') provides good quantification. The descriptions clearly state the technologies used (Python, C++).",
+        "suggestions": [
+          "For the 'NLP-focused hackathon', if the project is open-source, consider adding a link to its GitHub repository. This allows recruiters to review your code and contributions.",
+          "Elaborate slightly on the types of algorithmic challenges solved in the 'League of Coders' to give more insight into your problem-solving abilities."
+        ]
+      }
+    ],
+    "quick_wins": [
+      {
+        "change": "Add GitHub profile URL to contact information.",
+        "where": "Contact section",
+        "targetField": "github",
+        "fieldPath": [
+          "contact",
+          "github"
+        ],
+        "effort": "5 mins",
+        "impact": "High"
+      },
+      {
+        "change": "Add portfolio/personal website URL to contact information.",
+        "where": "Contact section",
+        "targetField": "portfolio",
+        "fieldPath": [
+          "contact",
+          "portfolio"
+        ],
+        "effort": "5 mins",
+        "impact": "Medium"
+      },
+      {
+        "change": "Quantify SEO impact in IndabaX Tunisia experience.",
+        "where": "Experience section, IndabaX Tunisia",
+        "targetField": "description",
+        "fieldPath": [
+          "experience",
+          0,
+          "description"
+        ],
+        "effort": "15 mins",
+        "impact": "High"
+      },
+      {
+        "change": "Rename 'SQL Databases' to just 'SQL' for conciseness in skills.",
+        "where": "Skills section, Technical",
+        "targetField": "technical",
+        "fieldPath": [
+          "skills",
+          "technical"
+        ],
+        "effort": "5 mins",
+        "impact": "Low"
+      }
+    ],
+    "top_priorities": [
+      {
+        "priority": 1,
+        "action": "Add GitHub and Portfolio/personal website URLs to the contact information to showcase technical work.",
+        "impact": "High",
+        "time_estimate": "15 mins",
+        "category": "Content"
+      },
+      {
+        "priority": 2,
+        "action": "Quantify achievements in the 'Experience' section for IndabaX Tunisia to demonstrate impact with numbers.",
+        "impact": "High",
+        "time_estimate": "30 mins",
+        "category": "Content"
+      },
+      {
+        "priority": 3,
+        "action": "Expand activity descriptions into 2-3 bullet points with action verbs and specific outcomes/technologies.",
+        "impact": "Medium",
+        "time_estimate": "30 mins",
+        "category": "Content"
+      }
+    ],
+    "grammar_and_clarity": {
+      "issues": []
+    },
+    "job_match_analysis": {
+      "relevance_score": 8,
+      "keyword_matches": [],
+      "missing_keywords": [
+        "TypeScript",
+        "LLMs",
+        "Azure",
+        "CI/CD",
+        "4–6 years Software development",
+        "RAG",
+        "Observability (Monitoring/Alerting, SLIs/SLOs)",
+        "Agenten",
+        "Reliability",
+        "APIs",
+        "Produktiv-Einsatz",
+        "Python (2)",
+        "Ownership",
+        "Machine Learning (1)",
+        "Cloud",
+        "Produktdenken",
+        "UI-Automation/RPA",
+        "AWS",
+        "Queues/Retries/Idempotenz",
+        "Deutsch C1",
+        "React/Next.js",
+        "AI/Automationspraxis",
+        "SQL (1)",
+        "Deep Learning (1)",
+        "Patterns",
+        "Tests",
+        "Integrations"
+      ],
+      "recommendations": [
+        "The most critical recommendation is to apply for roles suitable for a first-year ICT Engineering student, as this 'AI Founding Engineer' position requires 4-6 years of experience and specialized AI/ML skills that are not yet demonstrated in the CV.",
+        "To increase relevance for future AI/Automation roles, gain more advanced experience in Machine Learning and Deep Learning, specifically with LLMs, agents, or RAG techniques, and highlight projects demonstrating 'Produktiv-Einsatz' (production use).",
+        "Develop skills and explicitly list experience with modern web frameworks (TypeScript, React/Next.js) and cloud platforms (AWS/Azure).",
+        "Add keywords related to robust software engineering practices such as 'Tests', 'CI/CD', 'Observability', 'APIs', and 'Integrations' by gaining relevant experience and explicitly mentioning them.",
+        "If fluent in German, add 'Deutsch C1' to the languages section.",
+        "Quantify all achievements in experience and activities sections with metrics that demonstrate impact, aligning with 'Ownership & Produktdenken'."
+      ]
+    },
+    "global_analysis": {
+      "formatting_score": 9,
+      "content_score": 6
+    }
+  }
+}

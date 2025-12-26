@@ -1,0 +1,145 @@
+{
+  "timestamp": "2025-11-16T21:59:06.224937",
+  "structured_cv": {
+    "summary": "Highly motivated Freshman ICT engineering student at the Higher School Of Communication Of Tunis with a strong foundation and deep interest in Artificial Intelligence and Machine Learning. Driven by curiosity and innovation, I actively delve into emerging AI technologies and modern machine learning methodologies, seeking opportunities to apply technical skills in data-driven energy solutions.",
+    "contact": {
+      "name": "MOHAMED AMINE MSADDAK",
+      "email": "mohamedamine.msaddak@supcom.tn",
+      "phone": "+21650767482",
+      "location": "Ariana, Tunisia",
+      "linkedin": "https://www.linkedin.com/in/mohamed-amine-msaddak",
+      "github": "https://github.com/anas-dev0",
+      "portfolio": "Not provided"
+    },
+    "experience": [],
+    "education": [
+      {
+        "id": "edu_1",
+        "degree": "ICT Engineering Degree",
+        "institution": "Higher School Of Communication Of Tunis",
+        "location": "Ariana, Tunisia",
+        "startDate": "Sep. 2024",
+        "endDate": "Present",
+        "gpa": "Not provided",
+        "description": "Relevant Coursework: Telecommunication Networks, Artificial Intelligence (AI), Machine Learning (ML), Big Data, Probability & Statistics, Optimization Techniques, and Data Visualization, with a focus on applying these to energy systems.",
+        "achievements": []
+      },
+      {
+        "id": "edu_2",
+        "degree": "Pre-Engineering Studies",
+        "institution": "Preparatory Institute for Engineering Studies of Monastir",
+        "location": "Monastir, Tunisia",
+        "startDate": "Sep 2022",
+        "endDate": "Jun. 2024",
+        "gpa": "Not provided",
+        "description": "Not provided",
+        "achievements": [
+          "Ranked: 24/787"
+        ]
+      },
+      {
+        "id": "edu_3",
+        "degree": "Secondary Education",
+        "institution": "Ibn Sina High School",
+        "location": "Mahdia, Tunisia",
+        "startDate": "Sep. 2018",
+        "endDate": "Jun. 2022",
+        "gpa": "Not provided",
+        "description": "Technical Sciences Baccalaureate: Score: 16.92/20",
+        "achievements": []
+      }
+    ],
+    "skills": {
+      "technical": [
+        "Python (NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch)",
+        "C",
+        "C++",
+        "MATLAB",
+        "Statistical Analysis (Linear Algebra, Advanced Calculus, Probability & Probability Distributions, Optimization Techniques, Descriptive Statistics)",
+        "Data Science (Data Visualization, Data Pre-processing, Data Cleaning, Machine Learning, Deep Learning, NLP, LLMS)",
+        "Database Systems (SQL, Database Management & Data Warehousing)",
+        "Telecommunication Networks",
+        "AI & Machine Learning Frameworks",
+        "Development Tools & Methodologies (UML, Git)"
+      ],
+      "languages": [
+        "English (upper intermediate)",
+        "French (intermediate)",
+        "Arabic (Native Language)",
+        "Romanian (beginner)"
+      ],
+      "tools": [],
+      "soft_skills": [],
+      "other": []
+    },
+    "projects": [],
+    "certifications": [
+      {
+        "id": "cert_1",
+        "name": "NVIDIA Deep Learning Fundamentals",
+        "issuer": "NVIDIA",
+        "date": "March 2025",
+        "credential": "Not provided"
+      },
+      {
+        "id": "cert_2",
+        "name": "Cisco CCNA1",
+        "issuer": "Cisco",
+        "date": "April 2025",
+        "credential": "Not provided"
+      },
+      {
+        "id": "cert_3",
+        "name": "MATLAB Fundamentals",
+        "issuer": "MathWorks",
+        "date": "May 2025",
+        "credential": "Not provided"
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [
+      {
+        "id": "act_1",
+        "organization": "IEEE Sup'Com",
+        "title": "Member",
+        "startDate": "Sep. 2024",
+        "endDate": "Present",
+        "description": "As an IEEE Sup'Com Member, I actively participate in workshops and projects related to telecommunications and emerging technologies, collaborating with peers to explore practical applications of AI/ML concepts."
+      },
+      {
+        "id": "act_2",
+        "organization": "Google DSC Sup'Com",
+        "title": "Member",
+        "startDate": "Sep. 2024",
+        "endDate": "Present",
+        "description": "As a Google DSC Sup'Com Member, I contribute to community-driven projects, leveraging Google technologies and participating in learning sessions focused on data science and machine learning, enhancing my problem-solving skills."
+      },
+      {
+        "id": "act_3",
+        "organization": "Team Sup'Com",
+        "title": "Member",
+        "startDate": "Sep. 2024",
+        "endDate": "Present",
+        "description": "As a Team Sup'Com Member, I engage in team-based challenges and projects, developing leadership and communication skills while working on innovative solutions within the university community."
+      }
+    ],
+    "volunteer": [],
+    "other_sections": {
+      "Interests": [
+        {
+          "id": "other_1",
+          "content": "Sports, Gaming and Photography"
+        }
+      ]
+    }
+  },
+  "original_text": "Processed from file",
+  "job_description": "Clinero befreit Zahnarztpraxen von der Verwaltung. Der größte Schmerzpunkt heute: die Abrechnung. Unser agentisches OS automatisiert Dokumentation, Prüfung und Abrechnung zu 90% im Backend – ohne Systemwechsel in der Praxis.Mit produktiver Technologie, zahlender Kundenbasis und Profitabilität verfügen wir über ein belastbares Fundament, das wir jetzt gezielt skalieren. AlsAI Founding Engineerentwickelt du unseren Application-Layer weiter und bringst LLM-gestützte Automatisierung zuverlässig in den Praxisalltag.Unser Angebot: bis zu100k Fixgehalt + echtes EquityAufgabenDein Impact & Ownership ab Tag 1Applikation-Layer weiterentwickeln:Du entwickelst die Arbeitsumgebung für unsere Coding-Experts und realisierst spezialisierte Agenten für Abrechnungsfälle mit dem Ziel, 90% Automatisierung stabil im Betrieb zu erreichenPraxissysteme nahtlos anbinden:APIs, UI-Automation/ RPA, lokale Agenten – du sorgst für sichere und robuste Datenflüsse in die Praxis. Ohne Systemwechsel und sauberes Monitoring & AlertingSkalierbare Codebase & Rollouts:Du treibst Architektur, Multi-Tenant-Fähigkeit, Konfiguration und Zero-Downtime-Deployments voran. Schnelles Shippen ohne Qualität zu verlierenBuild mit echten Nutzer:innen:Du arbeitest im Live-Betrieb eng mit Medical-Coding-Experts und Praxen, holst direktes Feedback und erhöhst messbar Automatisierungsgrad, Durchlaufgeschwindigkeit und GenauigkeitQualifikationDein Profil4–6 Jahre Softwareentwicklung(Python, TypeScript, React/Next.js, SQL) mit soliden Patterns, Tests, CI/CD und Cloud-Erfahrung (AWS/Azure)AI-/Automationspraxis:erste Erfahrung mit LLMs/Agenten/RAG – oder nachweisbar schnelle Einarbeitung; Fokus aufProduktiv-Einsatz, nicht nur Notebook-DemosIntegrations- & Reliability-Mindset:APIs, UI-Automation/RPA; Observability (Monitoring/Alerting, SLIs/SLOs), Queues/Retries/IdempotenzArbeitsweise & Sprache:schnell bauen, lernen, liefern; Ownership & Produktdenken; Deutsch C1BenefitsUnser AngebotVergütung:Bis zu 100k FixgehaltBeteiligung:Echtes Equity (Vesting 4/1) – mit signifikantem Upside bei starker Performance & wachsender VerantwortungSetup: Remote/ Home Office möglich, flexible Zeiten, Office in München;MacBookund alle Tools, die du brauchstImpact & Entwicklung: Ownership ab Tag 1, direkter Zugang zum Gründerteam, klarer Wachstumspfad (Lead/ CTO-Track),etabliertes Geschäftsmodell & Marktzugang. Du steigst direkt in dieSkalierungein",
+  "file_info": {
+    "filename": "foulen fouleni.pdf",
+    "file_size_bytes": 51078,
+    "links_found": 4,
+    "processing_method": "PDF visual analysis + extracted links"
+  }
+}

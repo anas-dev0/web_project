@@ -1,0 +1,110 @@
+{
+  "timestamp": "2025-11-23T10:55:55.243202",
+  "structured_cv": {
+    "summary": "First-year ICT Engineering student at Sup'Com with a passion for machine learning, natural language processing, and web development. Led the development of the IndabaX Tunisia 2025 website as technical manager and placed 7th in an NLP-focused Al Anomaly Hackathon. Seeking a summer internship to apply expertise in C++, SQL, and Python to innovative projects.",
+    "contact": {
+      "name": "Anas Aouini",
+      "email": "anas.aouini@supcom.tn",
+      "phone": "+216 58934007",
+      "location": "Tunis, Tunisia",
+      "linkedin": "https://www.linkedin.com/in/anas-aouini",
+      "github": "https://github.com/Not provided",
+      "portfolio": "Not provided"
+    },
+    "experience": [],
+    "education": [
+      {
+        "id": "edu_1",
+        "degree": "Engineering Cycle in Information and Communication Technologies",
+        "institution": "Sup'Com (École Supérieure des Communications de Tunis)",
+        "location": "Tunis, Tunisia",
+        "startDate": "09/2024",
+        "endDate": "Present",
+        "gpa": "Not provided",
+        "description": "Not provided",
+        "achievements": []
+      },
+      {
+        "id": "edu_2",
+        "degree": "Preparatory Cycle for Engineering Studies",
+        "institution": "IPEIN - Institut Préparatoire aux Études d'Ingénieur de Nabeul",
+        "location": "Nabeul, Tunisia",
+        "startDate": "09/2022",
+        "endDate": "06/2024",
+        "gpa": "Not provided",
+        "description": "Focused on mathematics, physics, and foundational engineering principles",
+        "achievements": []
+      }
+    ],
+    "skills": {
+      "technical": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Flask",
+        "Python",
+        "C++",
+        "SQL Databases",
+        "Machine Learning (Beginner)",
+        "Deep Learning (Beginner)"
+      ],
+      "languages": [
+        "Arabic (Native)",
+        "English (Fluent)",
+        "French (Fluent)",
+        "German (Beginner)"
+      ],
+      "tools": [],
+      "soft_skills": [
+        "Problem-Solving",
+        "Adaptability",
+        "Team Collaboration"
+      ],
+      "other": []
+    },
+    "projects": [
+      {
+        "id": "proj_1",
+        "name": "IndabaX Tunisia 2025 Website",
+        "description": "Served as technical manager, single-handedly developing a responsive website (indabax-tunisia.com/2025) using HTML, CSS, and JavaScript. Implemented SEO best practices to enhance visibility and ensured cross-device compatibility. HTML, CSS, JavaScript",
+        "technologies": [
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "link": "https://indabax-tunisia.com/2025"
+      }
+    ],
+    "certifications": [],
+    "awards": [],
+    "publications": [],
+    "activities": [
+      {
+        "id": "act_1",
+        "organization": "GDG Sup'Com",
+        "title": "Participant, AI Anomaly Hackathon",
+        "startDate": "2024",
+        "endDate": "2024",
+        "description": "Participated in first-ever NLP-focused hackathon, collaborating on a natural language processing project using Python, with team placing 7th out of 18 teams. Demonstrated teamwork and foundational NLP skills in a competitive setting."
+      },
+      {
+        "id": "act_2",
+        "organization": "League of Coders - ENIT",
+        "title": "Competitor",
+        "startDate": "2024",
+        "endDate": "2024",
+        "description": "Competed in a competitive programming contest, solving algorithmic challenges using C++ and Python. Enhanced problem-solving and coding efficiency under time constraints."
+      }
+    ],
+    "volunteer": [],
+    "other_sections": {}
+  },
+  "original_text": "Processed from file",
+  "job_description": "Junior Frontend(React.js) DeveloperLocation: Cologne, hybridContract: PermanentAre you interested in the next big challenge?Our client is a big (2k employees in all major cities in Germany) company with several digital products and services on the market that make easier daily life of their customers.You will find the dynamics of e-commerce, agile processes, flat hierarchies and steep development curves.Now they are looking for aJunior Frontend(React.js) Developer to make their product even more customer-friendly and efficient.Requirements:You have a degree in IT (computer science, business informatics) or a comparable qualification and have in-depth knowledge of HTML and CSS.You have already gained initial experience in front-end development with React and TypeScript—ideally based on Remix/React Router v7.Clean code and performance and usability optimization are among your strengths.You are confident in using version control systems (e.g., Git) and have initial experience with build tools such as Vite or Webpack.Experience with REST APIs and, ideally, CI/CD pipelines is desirable.You are eager to take on responsibility and develop yourself further in a motivated team.Business fluent German and English skills (at least C1).Responsibilities:You will develop new features for the mobile phone comparison tool using React, TypeScript, and Remix.You will continuously improve existing front-end components in terms of performance and usability.You will work closely with backend, UX/UI, and product management in agile teams.Together with the team, you will design technical concepts for a modern frontend architecture.You will actively incorporate new technologies and trends in the JavaScript environment into the development.You will ensure high quality through automated testing and code reviews.Benefits:Flexible working time model with four days per week in the office and one day flexibly from the office or from home.Personal growth: they support your development with further training and regular feedback meetings to recognize and develop your strengths and potential.Open-ended contracts with an attractive and performance-oriented salary package including annual bonuses. As well as fitness cooperations, subsidized company bicycle leasing, etc.Independent, agile work in small teams with a strong team spirit. Short decision-making processes.An ergonomic workplace with modern equipment, including two additional screens and height-adjustable desks, from your first day at work.And much more.",
+  "file_info": {
+    "filename": "Anas_Aouini_CV.pdf",
+    "file_size_bytes": 39931,
+    "links_found": 4,
+    "processing_method": "PDF visual analysis + extracted links"
+  }
+}

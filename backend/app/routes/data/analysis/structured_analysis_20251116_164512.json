@@ -1,0 +1,421 @@
+{
+  "status": "success",
+  "analysis": {
+    "overall_score": 60,
+    "ats_score": 75,
+    "readability_score": 88,
+    "summary": "This CV has a strong foundation with clearly listed technical skills and academic achievements, demonstrating potential in AI and Machine Learning. However, it significantly lacks practical experience, project details, and quantifiable accomplishments, which are crucial for standing out in a competitive job market. The 'Extracurricular Activities' and 'Certifications' sections also need more detail to convey their full value.",
+    "critical_issues": [
+      "Inconsistent date separators (e.g., 'Sep. 2024 - Present' vs 'Sep 2022 - Jun. 2024') in Education and Extracurricular Activities sections.",
+      "Lack of consistent capitalization for section headings (e.g., 'Sep. 2024- Present' in activities vs. 'Sep. 2024 Present' in education).",
+      "Certifications section does not specify the issuer for 'MATLAB Fundamentals' or dates for any certification.",
+      "The CV lacks an 'Experience' section, which is crucial for demonstrating practical application of skills in real-world settings.",
+      "The 'Extracurricular Activities' are listed without any descriptions of roles, responsibilities, or achievements, making them less impactful.",
+      "The 'Objective' statement is quite generic and could be tailored more specifically to target roles or demonstrate unique aspirations.",
+      "Certifications are listed without dates, which makes it hard to gauge their recency or current relevance."
+    ],
+    "field_suggestions": [
+      {
+        "suggestionId": 1,
+        "targetField": "summary",
+        "fieldPath": [
+          "structured_cv",
+          "summary"
+        ],
+        "fieldId": "summary",
+        "originalValue": "Freshman ICT engineering student at the Higher School Of Communication Of Tunis with a deep interest in Artificial Intelligence and Machine Learning. Driven by curiosity and innovation, I'm actively delving into emerging AI technologies and modern machine learning methodologies.",
+        "improvedValue": "Highly motivated Freshman ICT engineering student at the Higher School Of Communication Of Tunis with a strong foundation and deep interest in Artificial Intelligence and Machine Learning. Driven by curiosity and innovation, I actively delve into emerging AI technologies and modern machine learning methodologies, seeking opportunities to apply technical skills in data-driven energy solutions.",
+        "issue_type": "clarity",
+        "severity": "high",
+        "problem": "The objective is a bit generic and doesn't explicitly link the candidate's skills or aspirations to specific industry applications, especially relevant to the job description's focus on energy.",
+        "explanation": "A more tailored objective immediately shows recruiters how your profile aligns with their needs, increasing the chances of grabbing their attention and demonstrating proactivity.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 2,
+        "targetField": "github",
+        "fieldPath": [
+          "structured_cv",
+          "contact",
+          "github"
+        ],
+        "fieldId": "contact_github",
+        "originalValue": "Not provided",
+        "improvedValue": "Add your GitHub URL (e.g., https://github.com/yourusername) to allow recruiters to review your code, projects, and contributions.",
+        "issue_type": "missing_info",
+        "severity": "critical",
+        "problem": "As an aspiring ICT engineer with skills in Python, ML, and data science, a GitHub profile is essential for showcasing practical work.",
+        "explanation": "GitHub provides concrete evidence of your coding abilities, project experience, and technical contributions, which is invaluable for technical roles like data science internships.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 3,
+        "targetField": "activities",
+        "fieldPath": [
+          "structured_cv",
+          "activities",
+          0,
+          "description"
+        ],
+        "fieldId": "act_1",
+        "originalValue": "Not provided",
+        "improvedValue": "As an IEEE Sup'Com Member, I actively participate in workshops and projects related to telecommunications and emerging technologies, collaborating with peers to explore practical applications of AI/ML concepts.",
+        "issue_type": "lack_of_detail",
+        "severity": "high",
+        "problem": "The description for 'IEEE Sup'Com, Member' is missing, failing to convey the candidate's involvement or contributions.",
+        "explanation": "Adding a description for extracurricular activities highlights transferable skills like teamwork, initiative, and practical application of knowledge, making the involvement more impactful.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 4,
+        "targetField": "activities",
+        "fieldPath": [
+          "structured_cv",
+          "activities",
+          1,
+          "description"
+        ],
+        "fieldId": "act_2",
+        "originalValue": "Not provided",
+        "improvedValue": "As a Google DSC Sup'Com Member, I contribute to community-driven projects, leveraging Google technologies and participating in learning sessions focused on data science and machine learning, enhancing my problem-solving skills.",
+        "issue_type": "lack_of_detail",
+        "severity": "high",
+        "problem": "The description for 'Google DSC Sup'Com, Member' is missing, leaving a gap in understanding the candidate's engagement.",
+        "explanation": "Detailed descriptions for activities like DSC membership can demonstrate proactive learning, collaboration, and specific skill development relevant to data science roles.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 5,
+        "targetField": "activities",
+        "fieldPath": [
+          "structured_cv",
+          "activities",
+          2,
+          "description"
+        ],
+        "fieldId": "act_3",
+        "originalValue": "Not provided",
+        "improvedValue": "As a Team Sup'Com Member, I engage in team-based challenges and projects, developing leadership and communication skills while working on innovative solutions within the university community.",
+        "issue_type": "lack_of_detail",
+        "severity": "medium",
+        "problem": "The description for 'Team Sup'Com, Member' is missing, missing an opportunity to show soft skills.",
+        "explanation": "Adding a description can highlight teamwork, problem-solving, and communication skills, which are valued in any professional environment.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 6,
+        "targetField": "certifications",
+        "fieldPath": [
+          "structured_cv",
+          "certifications",
+          0,
+          "date"
+        ],
+        "fieldId": "cert_1",
+        "originalValue": "Not provided",
+        "improvedValue": "Add the date this certification was obtained (e.g., 'Month YYYY'). Example: 'NVIDIA Deep Learning Fundamentals (Issued: October 2024)'",
+        "issue_type": "missing_info",
+        "severity": "medium",
+        "problem": "The 'NVIDIA Deep Learning Fundamentals' certification is missing the date it was obtained.",
+        "explanation": "Including dates for certifications verifies their recency and currency, which is important for showcasing up-to-date knowledge in rapidly evolving fields like Deep Learning.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 7,
+        "targetField": "certifications",
+        "fieldPath": [
+          "structured_cv",
+          "certifications",
+          1,
+          "date"
+        ],
+        "fieldId": "cert_2",
+        "originalValue": "Not provided",
+        "improvedValue": "Add the date this certification was obtained (e.g., 'Month YYYY'). Example: 'Cisco CCNA1 (Issued: May 2023)'",
+        "issue_type": "missing_info",
+        "severity": "medium",
+        "problem": "The 'Cisco CCNA1' certification is missing the date it was obtained.",
+        "explanation": "Dates help recruiters gauge how current your certifications are, which is particularly relevant for networking and technical skills that evolve over time.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 8,
+        "targetField": "certifications",
+        "fieldPath": [
+          "structured_cv",
+          "certifications",
+          2,
+          "date"
+        ],
+        "fieldId": "cert_3",
+        "originalValue": "Not provided",
+        "improvedValue": "Add the date this certification was obtained (e.g., 'Month YYYY'). Example: 'MATLAB Fundamentals (Issued: February 2023)'",
+        "issue_type": "missing_info",
+        "severity": "medium",
+        "problem": "The 'MATLAB Fundamentals' certification is missing the date it was obtained.",
+        "explanation": "Providing dates for all certifications adds credibility and context to your skill set.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 9,
+        "targetField": "certifications",
+        "fieldPath": [
+          "structured_cv",
+          "certifications",
+          2,
+          "issuer"
+        ],
+        "fieldId": "cert_3",
+        "originalValue": "Not provided",
+        "improvedValue": "Specify the issuing organization for 'MATLAB Fundamentals' (e.g., 'MathWorks'). Example: 'MATLAB Fundamentals (Issuer: MathWorks)'",
+        "issue_type": "missing_info",
+        "severity": "medium",
+        "problem": "The issuer for the 'MATLAB Fundamentals' certification is missing.",
+        "explanation": "Identifying the issuer adds credibility to the certification and allows recruiters to verify the course content and recognition.",
+        "impact": "Medium"
+      },
+      {
+        "suggestionId": 10,
+        "targetField": "education",
+        "fieldPath": [
+          "structured_cv",
+          "education",
+          0,
+          "description"
+        ],
+        "fieldId": "edu_1",
+        "originalValue": "Relevant Coursework: Telecommunication Networks, Artificial Intelligence and Big Data.",
+        "improvedValue": "Relevant Coursework: Telecommunication Networks, Artificial Intelligence (AI), Machine Learning (ML), Big Data, Probability & Statistics, Optimization Techniques, and Data Visualization, with a focus on applying these to energy systems.",
+        "issue_type": "keyword",
+        "severity": "high",
+        "problem": "The coursework description could be enhanced to include more specific keywords and link them to the job's requirements, especially 'energy models' and 'statistical methods'.",
+        "explanation": "Expanding on relevant coursework with specific terms mentioned in the job description (like 'statistical methods' and 'energy systems') will significantly improve ATS matching and relevance.",
+        "impact": "High"
+      },
+      {
+        "suggestionId": 11,
+        "targetField": "skills",
+        "fieldPath": [
+          "structured_cv",
+          "skills",
+          "technical"
+        ],
+        "fieldId": "skills_technical",
+        "originalValue": [
+          "Python",
+          "C",
+          "C++",
+          "MATLAB",
+          "Linear Algebra",
+          "Advanced calculus",
+          "Probability & Probability Distributions",
+          "Optimization Techniques",
+          "Descriptive Statistics",
+          "Data Visualization",
+          "Machine Learning",
+          "Deep Learning",
+          "NLP",
+          "LLMs",
+          "SQL",
+          "Network Telecommunications",
+          "ML",
+          "DL",
+          "Database Systems",
+          "Development Tools & Frameworks",
+          "AI & Machine Learning Frameworks",
+          "Database Management & Data Warehousing",
+          "UML"
+        ],
+        "improvedValue": [
+          "Python (NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch)",
+          "C",
+          "C++",
+          "MATLAB",
+          "Statistical Analysis (Linear Algebra, Advanced Calculus, Probability & Probability Distributions, Optimization Techniques, Descriptive Statistics)",
+          "Data Science (Data Visualization, Data Pre-processing, Data Cleaning, Machine Learning, Deep Learning, NLP, LLMs)",
+          "Database Systems (SQL, Database Management & Data Warehousing)",
+          "Telecommunication Networks",
+          "AI & Machine Learning Frameworks",
+          "Development Tools & Methodologies (UML, Git)"
+        ],
+        "issue_type": "keyword",
+        "severity": "high",
+        "problem": "The skills list, while comprehensive, could benefit from including specific libraries/frameworks within programming languages and organizing skills under more common data science terminology to improve keyword matching.",
+        "explanation": "Specifying libraries like NumPy, Pandas, Scikit-learn, TensorFlow, and PyTorch demonstrates practical experience, while clearer categorization improves readability and ATS parsing. Adding 'Data Pre-processing' and 'Data Cleaning' directly addresses job description keywords.",
+        "impact": "High"
+      }
+    ],
+    "section_analysis": [
+      {
+        "name": "Objective",
+        "quality_score": 6,
+        "feedback": "The objective is clear but somewhat generic. It states a deep interest but doesn't elaborate on specific goals or how the candidate can contribute to a specific role. While 'Driven by curiosity and innovation' sounds good, it could be more powerful if tied to specific experiences or aspirations.",
+        "suggestions": [
+          "Tailor the objective for each application, highlighting specific skills or experiences relevant to the job description.",
+          "Consider adding a sentence about what kind of role or company you are seeking and what unique value you bring. Example: 'Aspiring ICT engineer with a strong foundation in AI/ML, seeking an internship to apply theoretical knowledge in [specific area, e.g., energy modeling] and contribute to data-driven solutions.'"
+        ]
+      },
+      {
+        "name": "Education",
+        "quality_score": 8,
+        "feedback": "This section is well-structured and provides clear details including institutions, degrees, dates, and locations. The inclusion of 'Ranked: 24/787' and 'Score: 16.92/20' adds valuable quantification to academic achievements.",
+        "suggestions": [
+          "While strong, consider adding any academic projects or significant coursework related to specific skills (e.g., 'Developed a [Project Name] using Python for [Course Name]')."
+        ]
+      },
+      {
+        "name": "Skills",
+        "quality_score": 8,
+        "feedback": "The skills section is comprehensive and well-categorized, clearly listing relevant technical abilities from programming languages to data science and machine learning concepts. This provides a good overview of the candidate's technical foundation.",
+        "suggestions": [
+          "Where possible, consider adding a brief context or level of proficiency (e.g., 'Python (Advanced)', 'SQL (Intermediate)') or specific libraries/frameworks (e.g., 'Machine Learning (Scikit-learn, TensorFlow, PyTorch)').",
+          "Since 'energy models' is a key keyword for the job, you could specifically highlight skills or coursework related to this if you have any."
+        ]
+      },
+      {
+        "name": "Extracurricular Activities",
+        "quality_score": 4,
+        "feedback": "This section currently lists memberships without any details about the candidate's involvement, contributions, or achievements. This makes it difficult for recruiters to understand the impact of these activities.",
+        "suggestions": [
+          "For each activity, add 1-2 bullet points detailing responsibilities, projects worked on, skills utilized, or positive outcomes achieved. For example: 'IEEE Sup'Com, Member - Collaborated on [project name] to [achieve result], utilizing [skill].'"
+        ]
+      },
+      {
+        "name": "Certifications",
+        "quality_score": 5,
+        "feedback": "The certifications are relevant to the candidate's stated interests, but they lack crucial information such as the date obtained and, for 'MATLAB Fundamentals', the issuing organization. This reduces their credibility and utility.",
+        "suggestions": [
+          "Provide the date of completion for each certification. For 'MATLAB Fundamentals', identify and add the issuing organization. Example: 'NVIDIA Deep Learning Fundamentals (Issued: Month Year)'."
+        ]
+      },
+      {
+        "name": "Additional Information",
+        "quality_score": 7,
+        "feedback": "The language proficiency is well-detailed, including levels of fluency. Interests are brief and optional, but acceptable.",
+        "suggestions": [
+          "This section is good as is, but if space allows, consider briefly linking interests to soft skills (e.g., 'Photography - developed keen eye for detail and composition')."
+        ]
+      }
+    ],
+    "quick_wins": [
+      {
+        "change": "Standardize all date ranges to 'Month YYYY – Month YYYY' or 'Month YYYY – Present'. For example, change 'Sep 2022 - Jun. 2024' to 'September 2022 – June 2024'.",
+        "where": "Education and Extracurricular Activities sections.",
+        "targetField": "startDate/endDate",
+        "fieldPath": [
+          "structured_cv",
+          "education",
+          0,
+          "startDate"
+        ],
+        "effort": "15 mins",
+        "impact": "Medium"
+      },
+      {
+        "change": "Ensure consistent capitalization for all similar elements, especially dates and headings. For example, 'Sep. 2024 Present' vs 'Sep. 2024- Present'.",
+        "where": "Education and Extracurricular Activities sections.",
+        "targetField": "startDate/endDate",
+        "fieldPath": [
+          "structured_cv",
+          "education",
+          0,
+          "endDate"
+        ],
+        "effort": "5 mins",
+        "impact": "Low"
+      },
+      {
+        "change": "Add 'Git' to your 'Other Tools & Technologies' or 'Technical' skills list, as it's a fundamental development tool.",
+        "where": "Skills section, under 'Other Tools & Technologies'.",
+        "targetField": "technical",
+        "fieldPath": [
+          "structured_cv",
+          "skills",
+          "technical"
+        ],
+        "effort": "5 mins",
+        "impact": "Medium"
+      }
+    ],
+    "top_priorities": [
+      {
+        "priority": 1,
+        "action": "Add a 'Projects' section to demonstrate practical application of Data Science and Machine Learning skills.",
+        "impact": "High",
+        "time_estimate": "1 hour",
+        "category": "Content"
+      },
+      {
+        "priority": 2,
+        "action": "Add descriptions and achievements for each 'Extracurricular Activity' in the 'Extracurricular Activities' section.",
+        "impact": "High",
+        "time_estimate": "30 mins",
+        "category": "Content"
+      },
+      {
+        "priority": 3,
+        "action": "Add a GitHub URL to the 'Contact' section to provide access to code and project repositories.",
+        "impact": "High",
+        "time_estimate": "5 mins",
+        "category": "ATS"
+      },
+      {
+        "priority": 4,
+        "action": "Update the 'Certifications' section with dates obtained and, if possible, issuing organizations for all entries.",
+        "impact": "Medium",
+        "time_estimate": "15 mins",
+        "category": "Content"
+      }
+    ],
+    "grammar_and_clarity": {
+      "issues": [
+        "Inconsistent date separators (e.g., 'Sep. 2024 - Present' vs 'Sep 2022 - Jun. 2024') in Education and Extracurricular Activities sections.",
+        "Lack of consistent capitalization for section headings (e.g., 'Sep. 2024- Present' in activities vs. 'Sep. 2024 Present' in education).",
+        "Certifications section does not specify the issuer for 'MATLAB Fundamentals' or dates for any certification."
+      ]
+    },
+    "job_match_analysis": {
+      "relevance_score": 75,
+      "keyword_matches": [],
+      "missing_keywords": [
+        "Python (1)",
+        "energy models",
+        "validate energy models",
+        "energy (implied by 'energy models' in JD, but not direct CV match for 'energy')",
+        "datascience (1)",
+        "pre-process",
+        "analyze data",
+        "clean data sets (0 - 'clean data' derived from 'Data Science' skills, but not exact match)",
+        "statistical methods (1)",
+        "pre-process (0 - derived from 'Data Science' skills, but not exact match)",
+        "machine learning techniques (1)",
+        "decision-making in energy (0)",
+        "clean data sets",
+        "analyze data (0 - derived from 'Data Science' skills, but not exact match)",
+        "validate energy models (0 - 'energy models' not present)",
+        "team player (0)",
+        "clean data (0 - derived from 'Data Science' skills, but not exact match)",
+        "independent",
+        "initiative (1)",
+        "decision-making in energy",
+        "team player",
+        "independent (0)",
+        "proactive",
+        "read",
+        "proactive (0)",
+        "computer science (2 - implied by 'ICT engineering student', 'ICT Engineering Degree')"
+      ],
+      "recommendations": [
+        "Integrate 'energy models', 'energy systems', and 'decision-making in energy' into your 'Objective' statement or a new 'Projects' section, explicitly mentioning any relevant academic projects or coursework.",
+        "Explicitly add 'data pre-processing', 'data cleaning', and 'data analysis' to your 'Skills' section, possibly under 'Data Science & Machine Learning', to directly match job description requirements.",
+        "If you have any academic projects or coursework that involved creating or validating 'energy models', ensure these are detailed in a 'Projects' section, highlighting the techniques used.",
+        "Incorporate soft skills like 'proactive', 'independent', and 'team player' into the descriptions for your 'Extracurricular Activities' to demonstrate alignment with the company culture.",
+        "Expand on your 'Relevant Coursework' in the 'Higher School Of Communication Of Tunis' entry to include more specific data science processes like 'reading and analyzing data using statistical methods and machine learning techniques' if applicable."
+      ]
+    },
+    "global_analysis": {
+      "formatting_score": 7,
+      "content_score": 6
+    }
+  }
+}
